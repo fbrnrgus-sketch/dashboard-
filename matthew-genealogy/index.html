@@ -267,19 +267,23 @@ footer ul{margin:0;padding-left:16px}
 .foot-brand{font-family:var(--serif);font-size:.95rem;color:var(--ink);letter-spacing:.06em;margin-bottom:8px}
 
 /* modal */
-.modal{position:fixed;inset:0;z-index:120;display:none}
+.modal{position:fixed;inset:0;z-index:120;display:none;overscroll-behavior:contain}
+html.modal-open,body.modal-open{overflow:hidden}
 .modal[aria-hidden="false"]{display:block}
 .modal-bg{position:absolute;inset:0;background:rgba(18,12,7,.74);backdrop-filter:blur(6px)}
+/* flex (not grid) so the body can shrink below its content height and scroll */
 .modal-card{
   position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
-  width:min(1020px,calc(100% - 32px));max-height:min(90vh,880px);
+  width:min(1020px,calc(100% - 32px));
+  max-height:min(90vh,880px);
+  max-height:min(90dvh,880px);
   background:var(--paper2);border:1px solid var(--line2);border-radius:18px;overflow:hidden;
-  display:grid;grid-template-columns:minmax(0,44%) minmax(0,1fr);box-shadow:0 40px 100px -30px #000;
+  display:flex;align-items:stretch;box-shadow:0 40px 100px -30px #000;
   animation:pop .24s cubic-bezier(.2,.8,.3,1);
 }
 @keyframes pop{from{opacity:0;transform:translate(-50%,-47%) scale(.98)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
-.modal-media{position:relative;background:#120d08;min-height:260px}
-.modal-media img{width:100%;height:100%;object-fit:cover;filter:saturate(.97)}
+.modal-media{position:relative;flex:0 0 44%;width:44%;min-width:0;min-height:0;background:#120d08}
+.modal-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.97)}
 .modal-media .cap{
   position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;color:#f4e8d2;
   background:linear-gradient(180deg,transparent,rgba(12,8,4,.86));font-size:.74rem;line-height:1.55;
@@ -292,7 +296,11 @@ footer ul{margin:0;padding-left:16px}
   display:grid;place-items:center;font-size:18px;line-height:1;backdrop-filter:blur(6px);
 }
 .modal-close:hover{background:rgba(20,14,8,.85)}
-.modal-body{padding:26px 30px 22px;overflow-y:auto;overscroll-behavior:contain}
+.modal-body{
+  flex:1 1 auto;min-width:0;min-height:0;max-height:100%;
+  padding:26px 30px 22px;overflow-y:auto;overflow-x:hidden;
+  -webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;
+}
 .mbadges{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
 .mbadge{font-size:.74rem;padding:3px 9px;border-radius:999px;border:1px solid var(--line2);color:var(--ink2)}
 .he{font-family:"Segoe UI Hebrew","Arial Hebrew","Noto Sans Hebrew","David","Times New Roman",serif;font-weight:500;unicode-bidi:isolate;direction:rtl;letter-spacing:.02em}
@@ -336,8 +344,8 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
   .periods{grid-template-columns:1fr}
   .women-grid{grid-template-columns:repeat(3,1fr)}
   .note{grid-template-columns:1fr}
-  .modal-card{grid-template-columns:1fr;max-height:92vh}
-  .modal-media{height:34vh;min-height:220px}
+  .modal-card{flex-direction:column;max-height:92vh;max-height:92dvh}
+  .modal-media{flex:0 0 auto;width:auto;height:34vh;height:clamp(150px,30dvh,260px)}
   .modal-body{padding:22px 22px 18px}
 }
 @media(max-width:640px){
@@ -361,7 +369,7 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
   .bridge div:last-child{border-bottom:0}
   .pgroup-head{flex-wrap:wrap;gap:8px}
   .pgroup-head .gr{margin-left:0;width:100%;text-align:left}
-  .modal-media{height:30vh}
+  .modal-media{height:30vh;height:clamp(140px,26dvh,210px)}
   .mnav{position:static;bottom:auto}
   .foot-grid{grid-template-columns:1fr}
 }
@@ -738,6 +746,24 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
   var modal = $('#modal');
   var lastFocus = null;
   var current = -1;
+  var scrollLocked = false;
+
+  function lockScroll(){
+    if (scrollLocked) return;
+    scrollLocked = true;
+    var sbw = window.innerWidth - document.documentElement.clientWidth;
+    if (sbw > 1) document.body.style.paddingRight = sbw + 'px';
+    root.classList.add('modal-open');
+    document.body.classList.add('modal-open');
+  }
+
+  function unlockScroll(){
+    if (!scrollLocked) return;
+    scrollLocked = false;
+    root.classList.remove('modal-open');
+    document.body.classList.remove('modal-open');
+    document.body.style.paddingRight = '';
+  }
 
   function openScene(id){
     var s = byId[id];
@@ -765,7 +791,7 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
     $('#mPrev').disabled = current === 0;
     $('#mNext').disabled = current === SCENES.length - 1;
     modal.setAttribute('aria-hidden', 'false');
-    document.body.style.overflow = 'hidden';
+    lockScroll();
     $('#mBody').scrollTop = 0;
     $('.modal-close').focus({ preventScroll: true });
     try { history.replaceState(null, '', '#' + s.id); } catch(e){}
@@ -773,7 +799,7 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
 
   function closeModal(){
     modal.setAttribute('aria-hidden', 'true');
-    document.body.style.overflow = '';
+    unlockScroll();
     try { history.replaceState(null, '', location.pathname + location.search); } catch(e){}
     if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
   }
