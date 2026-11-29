@@ -1,0 +1,804 @@
+<!DOCTYPE html>
+<html lang="ko" data-theme="light">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#1b1410" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="description" content="마태복음 1장 1~17절의 족보를 3기 14대 구조로 풀어, 아브라함부터 예수까지 구약의 역사와 성경 본문, 성화 24점을 한 장면씩 따라가는 스토리보드." />
+<title>마태복음 1장 · 구약의 긴 이야기 — 족보 스토리보드</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231b1410'/%3E%3Cpath d='M50 20v60M32 40h36' stroke='%23d8ab63' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='78' r='5' fill='%23d8ab63'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+KR:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --paper:#f2e8d5;
+  --paper2:#fbf5e8;
+  --paper3:#ece0c8;
+  --ink:#2a2018;
+  --ink2:#574736;
+  --muted:#8b7860;
+  --line:#dccbaa;
+  --line2:#c9b48c;
+  --accent:#9a4a26;
+  --gold:#a97c3c;
+  --p1:#8a6a2f;
+  --p2:#9c4a2f;
+  --p3:#3f5b73;
+  --shadow:0 18px 40px -22px rgba(60,42,20,.55);
+  --shadow2:0 26px 60px -28px rgba(40,26,12,.6);
+  --r:16px;
+  --wrap:1180px;
+  --serif:"Noto Serif KR","Nanum Myeongjo","Apple SD Gothic Neo",Georgia,serif;
+  --sans:"Noto Sans KR","Pretendard","Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;
+  --texture:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='140' height='140' filter='url(%23n)' opacity='.045'/%3E%3C/svg%3E");
+}
+html[data-theme="dark"]{
+  --paper:#141008;
+  --paper2:#1d1710;
+  --paper3:#241c13;
+  --ink:#f1e7d4;
+  --ink2:#cdbda4;
+  --muted:#9c8b72;
+  --line:#3b3023;
+  --line2:#4d3f2c;
+  --accent:#dd925f;
+  --gold:#d9ad66;
+  --p1:#c2a15a;
+  --p2:#d98361;
+  --p3:#8fb0c8;
+  --shadow:0 18px 40px -22px rgba(0,0,0,.8);
+  --shadow2:0 26px 60px -28px rgba(0,0,0,.85);
+}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--sans);font-size:16px;line-height:1.75;
+  -webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility;
+  background-image:var(--texture);
+}
+img{display:block;max-width:100%}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:var(--accent);text-decoration:none}
+a:hover{text-decoration:underline}
+::selection{background:#d8ab6355}
+.wrap{width:min(var(--wrap),calc(100% - 44px));margin:0 auto}
+.skip{position:absolute;left:-9999px}
+.skip:focus{left:12px;top:12px;z-index:200;background:var(--paper2);padding:8px 14px;border-radius:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* ============ hero ============ */
+.hero{position:relative;color:#f6ecda;background:#191209;overflow:hidden;isolation:isolate}
+.hero::before{
+  content:"";position:absolute;inset:0;z-index:-2;
+  background:url("assets/01-abraham.jpg") center 38%/cover no-repeat;
+  filter:sepia(.5) contrast(.95) brightness(.62);
+  transform:scale(1.03);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;z-index:-1;
+  background:
+    radial-gradient(120% 90% at 78% 10%,rgba(216,171,99,.22),transparent 55%),
+    linear-gradient(180deg,rgba(16,10,6,.72) 0%,rgba(16,10,6,.55) 45%,rgba(16,10,6,.92) 100%),
+    linear-gradient(90deg,rgba(16,10,6,.86),rgba(16,10,6,.35) 70%);
+}
+.hero-top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0 0}
+.brand{display:flex;align-items:center;gap:10px;font-family:var(--serif);font-size:.86rem;letter-spacing:.14em;color:#e8d9bd;text-transform:uppercase}
+.brand .cross{width:22px;height:22px;flex:none}
+.hero-body{padding:clamp(46px,8vw,96px) 0 clamp(38px,6vw,72px);max-width:790px}
+.eyebrow{font-size:.78rem;letter-spacing:.22em;color:#d9ad66;margin:0 0 20px;font-weight:500}
+.hero h1{
+  font-family:var(--serif);font-weight:600;margin:0 0 22px;
+  font-size:clamp(2rem,5.6vw,3.7rem);line-height:1.28;letter-spacing:-.02em;
+  text-shadow:0 2px 30px rgba(0,0,0,.45);
+}
+.hero h1 em{font-style:normal;color:#f0c98b}
+.lede{margin:0 0 30px;color:#e3d5bf;font-size:clamp(.98rem,1.6vw,1.1rem);max-width:58ch;line-height:1.85}
+.stats{display:flex;flex-wrap:wrap;gap:10px 26px;margin:0 0 34px;padding:0;list-style:none}
+.stats li{display:flex;align-items:baseline;gap:8px;font-size:.9rem;color:#cbb89a}
+.stats b{font-family:var(--serif);font-size:1.5rem;color:#f3e3c6;font-weight:600}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.btn{
+  display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:999px;
+  font-size:.92rem;font-weight:500;border:1px solid #d8ab6366;color:#f6ecda;
+  background:rgba(216,171,99,.1);transition:.2s;text-decoration:none;
+}
+.btn:hover{background:rgba(216,171,99,.2);text-decoration:none;border-color:#d8ab63aa}
+.btn.solid{background:#d8ab63;color:#231708;border-color:#d8ab63}
+.btn.solid:hover{background:#ecc185}
+.hero-foot{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;border-top:1px solid #ffffff1a;padding:16px 0 20px;font-size:.78rem;color:#a9977c;letter-spacing:.03em}
+
+/* ============ sticky toolbar ============ */
+.toolbar{
+  position:sticky;top:0;z-index:60;background:var(--paper2);background:color-mix(in srgb,var(--paper2) 92%,transparent);
+  border-bottom:1px solid var(--line);backdrop-filter:blur(14px) saturate(1.1);
+}
+.toolbar-inner{display:flex;align-items:center;gap:14px;padding:10px 0;flex-wrap:wrap}
+.tb-title{font-family:var(--serif);font-weight:600;font-size:.95rem;white-space:nowrap;margin-right:2px}
+.tb-title span{color:var(--muted);font-weight:400;font-size:.8rem;margin-left:6px}
+.filters{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;padding:2px}
+.filters::-webkit-scrollbar{display:none}
+.chip{
+  flex:none;padding:7px 13px;border-radius:999px;border:1px solid var(--line2);
+  font-size:.82rem;color:var(--ink2);background:transparent;transition:.18s;white-space:nowrap;
+}
+.chip:hover{border-color:var(--gold);color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--ink);color:var(--paper2);border-color:var(--ink)}
+.chip .c{opacity:.55;font-size:.75em;margin-left:5px}
+.search{position:relative;flex:none}
+.search input{
+  width:190px;padding:8px 12px 8px 32px;border-radius:999px;border:1px solid var(--line2);
+  background:var(--paper);color:var(--ink);font-size:.84rem;outline:none;transition:.2s;
+}
+.search input:focus{border-color:var(--gold);box-shadow:0 0 0 3px #b0844222;width:230px}
+.search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:14px;height:14px;stroke:var(--muted);fill:none;stroke-width:2}
+.icon-btn{width:36px;height:36px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;transition:.2s}
+.icon-btn:hover{border-color:var(--gold);background:var(--paper3)}
+.icon-btn svg{width:16px;height:16px;stroke:var(--ink2);fill:none;stroke-width:1.8;stroke-linecap:round}
+
+/* ============ sections ============ */
+main{display:block}
+section{padding:clamp(46px,7vw,86px) 0}
+.sec-head{max-width:760px;margin-bottom:34px}
+.kicker{font-size:.76rem;letter-spacing:.2em;color:var(--accent);font-weight:700;margin:0 0 12px}
+.sec-head h2{font-family:var(--serif);font-weight:600;font-size:clamp(1.55rem,3.4vw,2.35rem);line-height:1.35;margin:0 0 14px;letter-spacing:-.02em}
+.sec-head p{margin:0;color:var(--ink2);font-size:.98rem;max-width:62ch}
+
+/* structure */
+#overview{border-bottom:1px solid var(--line);background:linear-gradient(180deg,var(--paper) 0%,var(--paper2) 100%)}
+.periods{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:stretch}
+.period{
+  position:relative;background:var(--paper2);border:1px solid var(--line);border-radius:var(--r);
+  padding:24px 22px 20px;box-shadow:var(--shadow);overflow:hidden;
+}
+.period::before{content:"";position:absolute;inset:0 0 auto;height:4px;background:var(--pc)}
+.period .pno{font-family:var(--serif);font-size:2.9rem;line-height:1;color:var(--pc);opacity:.24;position:absolute;right:18px;top:10px;font-weight:700}
+.period h3{font-family:var(--serif);font-size:1.18rem;margin:2px 0 4px;font-weight:600}
+.period .range{font-size:.85rem;color:var(--ink2);margin:0 0 2px}
+.period .years{font-size:.76rem;color:var(--muted);margin:0 0 14px;letter-spacing:.02em}
+.period .pdesc{font-size:.84rem;color:var(--ink2);margin:0 0 16px;min-height:2.9em}
+.gens{display:flex;flex-wrap:wrap;gap:5px;margin:0;padding:0;list-style:none}
+.gens button{
+  font-size:.76rem;padding:3px 8px;border-radius:6px;background:var(--paper3);
+  color:var(--ink2);border:1px solid transparent;transition:.15s;
+}
+.gens button:hover{border-color:var(--pc);color:var(--ink)}
+.gens .count{font-size:.74rem;color:var(--muted);width:100%;margin-top:6px}
+
+.note{
+  margin-top:22px;display:grid;grid-template-columns:1fr 1fr;gap:18px;
+}
+.note-box{
+  background:var(--paper2);border:1px solid var(--line);border-left:3px solid var(--gold);
+  border-radius:12px;padding:18px 20px;
+}
+.note-box h3{font-family:var(--serif);font-size:1rem;margin:0 0 10px;font-weight:600}
+.note-box p,.note-box li{font-size:.86rem;color:var(--ink2);margin:0 0 8px;line-height:1.7}
+.note-box ul{margin:0;padding-left:18px}
+.note-box li::marker{color:var(--gold)}
+.note-box b{color:var(--ink)}
+
+.bridge{display:flex;flex-wrap:wrap;gap:0;margin-top:22px;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:var(--paper2)}
+.bridge div{flex:1 1 150px;padding:14px 16px;border-right:1px solid var(--line);position:relative}
+.bridge div:last-child{border-right:0}
+.bridge .bn{display:block;font-family:var(--serif);font-size:.95rem;font-weight:600;margin-bottom:3px}
+.bridge .bb{display:block;font-size:.74rem;color:var(--muted);margin-bottom:6px}
+.bridge .bt{display:block;font-size:.78rem;color:var(--ink2)}
+
+.women{margin-top:34px}
+.women-head{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
+.women-head h3{font-family:var(--serif);font-size:1.2rem;margin:0;font-weight:600}
+.women-head span{font-size:.8rem;color:var(--muted)}
+.women-grid{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}
+.wcard{
+  text-align:left;background:var(--paper2);border:1px solid var(--line);border-radius:12px;
+  padding:14px 14px 12px;transition:.2s;display:flex;flex-direction:column;gap:4px;
+}
+.wcard:hover{transform:translateY(-2px);border-color:var(--gold);box-shadow:var(--shadow)}
+.wcard .wn{font-family:var(--serif);font-size:1rem;font-weight:600;display:flex;align-items:center;gap:6px}
+.wcard .wn::before{content:"◈";color:var(--accent);font-size:.8rem}
+.wcard .wl{font-size:.72rem;color:var(--muted)}
+.wcard .wd{font-size:.78rem;color:var(--ink2);line-height:1.6;margin-top:2px}
+
+/* board */
+.board-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.count-line{font-size:.84rem;color:var(--muted)}
+.count-line b{color:var(--ink);font-weight:600}
+.pgroup{margin-bottom:46px;scroll-margin-top:80px}
+.pgroup-head{display:flex;align-items:center;gap:14px;margin-bottom:20px;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.pgroup-head .gno{font-family:var(--serif);font-size:1.6rem;color:var(--pc);font-weight:600;line-height:1}
+.pgroup-head h2{font-family:var(--serif);font-size:1.18rem;margin:0;font-weight:600}
+.pgroup-head .gr{font-size:.8rem;color:var(--muted);margin-left:auto;text-align:right}
+.pgroup-head .bar{width:3px;height:26px;background:var(--pc);border-radius:2px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(285px,1fr));gap:20px}
+.card{
+  position:relative;display:flex;flex-direction:column;text-align:left;
+  background:var(--paper2);border:1px solid var(--line);border-radius:var(--r);
+  overflow:hidden;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+  cursor:pointer;
+}
+.card:hover,.card:focus-visible{transform:translateY(-4px);box-shadow:var(--shadow2);border-color:var(--line2);outline:none}
+.card-img{position:relative;aspect-ratio:5/4;overflow:hidden;background:var(--paper3)}
+.card-img img{width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);filter:saturate(.95)}
+.card:hover .card-img img{transform:scale(1.04)}
+.card-img::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,14,8,.28) 0%,transparent 34%,transparent 66%,rgba(20,14,8,.42) 100%)}
+.gen{
+  position:absolute;left:12px;top:12px;z-index:2;font-size:.7rem;letter-spacing:.04em;
+  padding:4px 9px;border-radius:999px;background:rgba(24,16,9,.62);color:#f4e7cf;
+  border:1px solid rgba(255,255,255,.22);backdrop-filter:blur(6px);
+}
+.gen::before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--pc);margin-right:5px;vertical-align:1px}
+.wbadge{
+  position:absolute;right:12px;top:12px;z-index:2;font-size:.68rem;padding:4px 8px;border-radius:999px;
+  background:rgba(154,74,38,.86);color:#fdf2e2;border:1px solid rgba(255,255,255,.18);
+}
+.cnum{position:absolute;right:12px;bottom:10px;z-index:2;font-family:var(--serif);font-size:.78rem;color:#f0e2c8;opacity:.85;letter-spacing:.08em}
+.card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
+.vchip{align-self:flex-start;font-size:.7rem;letter-spacing:.04em;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);padding:2px 8px;border-radius:5px;font-weight:500}
+.card h3{font-family:var(--serif);font-size:1.16rem;font-weight:600;margin:0;line-height:1.4}
+.card .csub{font-size:.8rem;color:var(--muted);margin:0}
+.card .csum{font-size:.86rem;color:var(--ink2);margin:4px 0 0;line-height:1.65}
+.card .crefs{margin:8px 0 0;padding-top:9px;border-top:1px dashed var(--line);font-size:.73rem;color:var(--muted);line-height:1.5;
+  display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.empty{padding:60px 0;text-align:center;color:var(--muted);display:none}
+.empty b{display:block;font-family:var(--serif);color:var(--ink);font-size:1.1rem;margin-bottom:6px}
+
+/* text section */
+#passage{background:linear-gradient(180deg,var(--paper2),var(--paper));border-top:1px solid var(--line)}
+.passage-box{background:var(--paper2);border:1px solid var(--line);border-radius:var(--r);padding:clamp(22px,4vw,40px);box-shadow:var(--shadow);max-width:900px}
+.passage-box ol{list-style:none;margin:0;padding:0;counter-reset:v}
+.passage-box li{position:relative;padding:7px 0 7px 34px;border-bottom:1px solid color-mix(in srgb,var(--line) 55%,transparent);font-family:var(--serif);font-size:.98rem;line-height:1.85}
+.passage-box li:last-child{border-bottom:0}
+.passage-box li sup{position:absolute;left:2px;top:9px;font-family:var(--sans);font-size:.68rem;color:var(--accent);font-weight:700;letter-spacing:.02em}
+.passage-box li.p1end,.passage-box li.p2end,.passage-box li.p3start{padding-top:18px}
+.passage-box li .mark{display:inline-block;font-family:var(--sans);font-size:.66rem;color:var(--paper2);background:var(--muted);padding:1px 7px;border-radius:4px;margin-left:8px;vertical-align:2px;letter-spacing:.04em}
+.passage-box li.summary{border-top:1px solid var(--line2);margin-top:8px;padding-top:16px;font-weight:600;background:linear-gradient(90deg,color-mix(in srgb,var(--gold) 12%,transparent),transparent)}
+.passage-note{font-size:.8rem;color:var(--muted);margin:16px 0 0}
+
+/* footer */
+footer{border-top:1px solid var(--line);background:var(--paper2);padding:38px 0 54px}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr;gap:28px}
+footer h3{font-family:var(--serif);font-size:1rem;margin:0 0 10px}
+footer p,footer li{font-size:.8rem;color:var(--muted);line-height:1.75;margin:0 0 6px}
+footer ul{margin:0;padding-left:16px}
+.foot-brand{font-family:var(--serif);font-size:.95rem;color:var(--ink);letter-spacing:.06em;margin-bottom:8px}
+
+/* modal */
+.modal{position:fixed;inset:0;z-index:120;display:none}
+.modal[aria-hidden="false"]{display:block}
+.modal-bg{position:absolute;inset:0;background:rgba(18,12,7,.74);backdrop-filter:blur(6px)}
+.modal-card{
+  position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);
+  width:min(1020px,calc(100% - 32px));max-height:min(90vh,880px);
+  background:var(--paper2);border:1px solid var(--line2);border-radius:18px;overflow:hidden;
+  display:grid;grid-template-columns:minmax(0,44%) minmax(0,1fr);box-shadow:0 40px 100px -30px #000;
+  animation:pop .24s cubic-bezier(.2,.8,.3,1);
+}
+@keyframes pop{from{opacity:0;transform:translate(-50%,-47%) scale(.98)}to{opacity:1;transform:translate(-50%,-50%) scale(1)}}
+.modal-media{position:relative;background:#120d08;min-height:260px}
+.modal-media img{width:100%;height:100%;object-fit:cover;filter:saturate(.97)}
+.modal-media .cap{
+  position:absolute;left:0;right:0;bottom:0;padding:34px 18px 14px;color:#f4e8d2;
+  background:linear-gradient(180deg,transparent,rgba(12,8,4,.86));font-size:.74rem;line-height:1.55;
+}
+.modal-media .cap b{display:block;font-family:var(--serif);font-size:.9rem;font-weight:500;margin-bottom:2px}
+.modal-media .cap a{color:#e8c793;font-size:.7rem}
+.modal-close{
+  position:absolute;right:12px;top:12px;z-index:5;width:38px;height:38px;border-radius:50%;
+  background:rgba(20,14,8,.6);border:1px solid rgba(255,255,255,.25);color:#f6ecda;
+  display:grid;place-items:center;font-size:18px;line-height:1;backdrop-filter:blur(6px);
+}
+.modal-close:hover{background:rgba(20,14,8,.85)}
+.modal-body{padding:26px 30px 22px;overflow-y:auto;overscroll-behavior:contain}
+.mbadges{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:12px}
+.mbadge{font-size:.7rem;padding:3px 9px;border-radius:999px;border:1px solid var(--line2);color:var(--ink2)}
+.mbadge.p{background:color-mix(in srgb,var(--pc) 16%,transparent);border-color:color-mix(in srgb,var(--pc) 40%,transparent);color:var(--ink)}
+.mbadge.v{color:var(--accent);border-color:color-mix(in srgb,var(--accent) 35%,transparent)}
+.modal-body h2{font-family:var(--serif);font-size:clamp(1.35rem,2.6vw,1.75rem);margin:0 0 4px;font-weight:600;line-height:1.35}
+.msub{font-size:.86rem;color:var(--muted);margin:0 0 6px}
+.mera{font-size:.75rem;color:var(--muted);letter-spacing:.02em;margin:0 0 16px}
+.mstory p{font-size:.9rem;color:var(--ink2);line-height:1.85;margin:0 0 11px}
+blockquote.key{
+  margin:18px 0;padding:14px 16px 14px 18px;border-left:3px solid var(--gold);
+  background:rgba(169,124,60,.09);background:color-mix(in srgb,var(--gold) 9%,transparent);border-radius:0 10px 10px 0;
+}
+blockquote.key p{font-family:var(--serif);font-size:.94rem;color:var(--ink);margin:0 0 6px;line-height:1.75}
+blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);letter-spacing:.04em}
+.mrefs h3{font-family:var(--serif);font-size:.9rem;margin:18px 0 8px;font-weight:600}
+.mrefs ul{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+.mrefs li{font-size:.74rem;padding:3px 9px;border:1px solid var(--line);border-radius:6px;color:var(--ink2);background:var(--paper)}
+.mbooks{font-size:.76rem;color:var(--muted);margin:12px 0 0}
+.mbooks b{color:var(--ink2);font-weight:500}
+.mnav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line);position:sticky;bottom:-22px;background:var(--paper2)}
+.mnav button{
+  display:inline-flex;align-items:center;gap:6px;font-size:.8rem;padding:8px 13px;border-radius:999px;
+  border:1px solid var(--line2);color:var(--ink2);transition:.18s;
+}
+.mnav button:hover:not(:disabled){border-color:var(--gold);color:var(--ink)}
+.mnav button:disabled{opacity:.35;cursor:default}
+.mnav span{font-size:.74rem;color:var(--muted)}
+
+/* top button */
+.totop{
+  position:fixed;right:18px;bottom:18px;z-index:70;width:42px;height:42px;border-radius:50%;
+  background:var(--paper2);border:1px solid var(--line2);display:grid;place-items:center;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.25s;
+}
+.totop.show{opacity:1;pointer-events:auto}
+.totop svg{width:16px;height:16px;stroke:var(--ink2);fill:none;stroke-width:2}
+
+@media(max-width:980px){
+  .periods{grid-template-columns:1fr}
+  .women-grid{grid-template-columns:repeat(3,1fr)}
+  .note{grid-template-columns:1fr}
+  .modal-card{grid-template-columns:1fr;max-height:92vh}
+  .modal-media{height:34vh;min-height:220px}
+  .modal-body{padding:22px 22px 18px}
+}
+@media(max-width:640px){
+  .wrap{width:calc(100% - 28px)}
+  .hero-top{padding-top:16px}
+  .hero-body{padding:38px 0 34px}
+  .stats{gap:8px 18px}
+  .stats li{font-size:.8rem}
+  .stats b{font-size:1.22rem}
+  .toolbar-inner{gap:8px;padding:8px 0}
+  .tb-title{width:100%;font-size:.86rem}
+  .tb-title span{display:none}
+  .search{flex:1}
+  .search input,.search input:focus{width:100%}
+  .filters{order:3;width:100%;flex:none}
+  .women-grid{grid-template-columns:1fr 1fr}
+  .cards{grid-template-columns:1fr;gap:16px}
+  .card-img{aspect-ratio:16/10}
+  .bridge div{flex:1 1 100%;border-right:0;border-bottom:1px solid var(--line)}
+  .bridge div:last-child{border-bottom:0}
+  .pgroup-head{flex-wrap:wrap;gap:8px}
+  .pgroup-head .gr{margin-left:0;width:100%;text-align:left}
+  .modal-media{height:30vh}
+  .mnav{position:static;bottom:auto}
+  .foot-grid{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){
+  *{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#board">스토리보드로 바로 가기</a>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="hero-top">
+      <div class="brand">
+        <svg class="cross" viewBox="0 0 24 24" fill="none" stroke="#d8ab63" stroke-width="1.5"><path d="M12 2v20M5 8h14"/></svg>
+        <span>Bible Storyboard</span>
+      </div>
+      <a class="btn" href="#passage" style="padding:8px 15px;font-size:.8rem">본문 읽기</a>
+    </div>
+    <div class="hero-body">
+      <p class="eyebrow">마태복음 1장 1~17절 · 족보 스토리보드</p>
+      <h1>마태복음 1장,<br><em>구약의 긴 이야기</em>가 한 줄로</h1>
+      <p class="lede">아브라함에서 예수까지. 족보에 적힌 42개의 이름 뒤에는 부르심과 노예 생활, 왕국과 분열, 예언과 포로, 그리고 400년의 침묵이 겹쳐 있습니다. 24개의 장면과 성화로 그 역사를 한 장면씩 따라갑니다.</p>
+      <ul class="stats">
+        <li><b>3기</b> 14대씩</li>
+        <li><b>24</b> 스토리 장면</li>
+        <li><b>39</b> 구약 성경</li>
+        <li><b>5</b> 족보 속 여인</li>
+      </ul>
+      <div class="cta">
+        <a class="btn solid" href="#overview">족보 한눈에 보기 →</a>
+        <a class="btn" href="#board">장면별로 따라가기</a>
+      </div>
+    </div>
+    <div class="hero-foot">
+      <span>성경 인용 · 개역개정</span>
+      <span>삽화 · Wikimedia Commons 퍼블릭 도메인</span>
+    </div>
+  </div>
+</header>
+
+<div class="toolbar" id="toolbar">
+  <div class="wrap toolbar-inner">
+    <div class="tb-title">마태복음 1장 족보 <span>3기 14대 · 24장면</span></div>
+    <div class="filters" role="group" aria-label="시대 필터">
+      <button class="chip" data-filter="all" aria-pressed="true">전체 <span class="c">24</span></button>
+      <button class="chip" data-filter="1" aria-pressed="false">제1기 · 아브라함~다윗 <span class="c">10</span></button>
+      <button class="chip" data-filter="2" aria-pressed="false">제2기 · 솔로몬~포로 <span class="c">11</span></button>
+      <button class="chip" data-filter="3" aria-pressed="false">제3기 · 귀환~예수님 <span class="c">3</span></button>
+      <button class="chip" data-filter="women" aria-pressed="false">족보 속 다섯 여인 <span class="c">5</span></button>
+    </div>
+    <div class="search">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input id="q" type="search" placeholder="인물·성경책 검색" aria-label="인물이나 성경책으로 검색" autocomplete="off" />
+    </div>
+    <button class="icon-btn" id="theme" title="촛불 모드 / 낮 모드" aria-label="화면 밝기 전환">
+      <svg id="themeIcon" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.2 5.2l1.8 1.8M17 17l1.8 1.8M18.8 5.2L17 7M7 17l-1.8 1.8"/></svg>
+    </button>
+  </div>
+</div>
+
+<main>
+  <section id="overview">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">구조 한눈에</p>
+        <h2>열네 대, 열네 대, 열네 대</h2>
+        <p>마태는 예수의 계보를 세 시기로 나누어 각각 열네 대씩 정리합니다(마 1:17). 숫자 맞춤은 의도적입니다. 다윗의 이름은 히브리 글자로 <b>דוד</b>(달렛·바브·달렛)인데, 각 글자의 숫자값을 더하면 14가 됩니다. 족보 자체가 “다윗의 자손”이라는 표제를 새기는 셈입니다.</p>
+      </div>
+      <div class="periods" id="periods"></div>
+
+      <div class="note">
+        <div class="note-box">
+          <h3>왜 이름이 42개보다 적어 보일까</h3>
+          <ul>
+            <li>제2기에는 <b>아하시야 · 요아스 · 아마샤</b> 세 왕이 빠져 있습니다. 마 1:8의 “요람은 웃시야를 낳고”는 실제로 3대를 건너뛴 표현입니다(왕하 8~14장).</li>
+            <li><b>여호야김</b>도 빠집니다. 마 1:11은 요시야가 여고냐를 낳았다고 요약합니다(왕하 23:34~24:6).</li>
+            <li>제3기의 14대는 <b>여고냐</b>를 첫 이름으로 세는 방식입니다. 포로라는 사건이 제2기의 끝과 제3기의 시작에 동시에 걸쳐 있기 때문입니다(마 1:11~12).</li>
+          </ul>
+        </div>
+        <div class="note-box">
+          <h3>족보가 놓인 구약의 지도</h3>
+          <p>마태의 이름들은 구약의 책들을 순서대로 지나갑니다. 창세기의 약속에서 출애굽과 광야를 지나, 여호수아의 정복과 사사 시대, 사무엘·열왕기의 왕국, 이사야의 예언, 바벨론 포로, 에스라의 귀환까지. 그 뒤 말라기에서 400년이 멈춥니다.</p>
+          <p style="margin-bottom:0">아래 띠를 누르면 그 시대의 장면만 골라 볼 수 있습니다.</p>
+        </div>
+      </div>
+
+      <div class="bridge" id="bridge" role="group" aria-label="구약의 흐름"></div>
+
+      <div class="women">
+        <div class="women-head">
+          <h3>족보에 이름을 남긴 다섯 여인</h3>
+          <span>남성 중심의 계보에 왜 이 이름들이 있을까</span>
+        </div>
+        <div class="women-grid" id="womenGrid"></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="board" style="padding-top:0">
+    <div class="wrap">
+      <div class="board-head" style="padding-top:clamp(36px,5vw,60px)">
+        <div class="sec-head" style="margin:0">
+          <p class="kicker">스토리보드 · 24장면</p>
+          <h2>한 사람, 한 장면, 한 시대</h2>
+          <p>카드를 누르면 큰 그림과 함께 그 세대에 구약에서 일어난 일, 관련 성경 본문, 핵심 구절을 볼 수 있습니다. 이전·다음 세대로 이어서 읽어 보세요.</p>
+        </div>
+        <p class="count-line"><b id="visibleCount">24</b>개 장면 표시 중</p>
+      </div>
+      <div id="groups"></div>
+      <div class="empty" id="empty"><b>해당하는 장면이 없습니다</b>다른 인물 이름이나 성경책 이름으로 검색해 보세요.</div>
+    </div>
+  </section>
+
+  <section id="passage">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="kicker">본문</p>
+        <h2>마태복음 1장 1~17절</h2>
+        <p>개역개정. 시기 구분선을 따라 읽으면 열네 대씩 세 번이 눈에 들어옵니다.</p>
+      </div>
+      <div class="passage-box">
+        <ol id="passageList"></ol>
+        <p class="passage-note">‘낳고’로 이어지는 족보는 생물학적 혈통만이 아니라 왕위 계승과 언약의 계보를 가리킵니다. 마태는 마리아에게서 예수가 나셨다고 따로 밝혀(1:16), 요셉이 친아버지가 아님을 분명히 합니다.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot-grid">
+    <div>
+      <div class="foot-brand">마태복음 1장 · 구약 스토리보드</div>
+      <p>성경 본문은 개역개정을 따랐습니다. 구약 역사의 연대는 학계의 통용 연대를 따르며, 일부는 추정입니다.</p>
+      <p>삽화는 Wikimedia Commons에서 내려받은 퍼블릭 도메인 작품을 웹용으로 변환해 넣었습니다. 각 작품의 원본과 작가 정보는 장면 상세에서 확인할 수 있습니다.</p>
+    </div>
+    <div>
+      <h3>작품 출처</h3>
+      <ul>
+        <li>귀스타브 도레 성경 삽화 (1866)</li>
+        <li>율리우스 슈노르 폰 카롤스펠트, 제임스 티소, 렘브란트, 라파엘로, 베로네세, 루벤스 외</li>
+        <li>리츠크뮤지엄 · 내셔널 트러스트 · 루브르 등 소장품</li>
+        <li>모든 이미지 퍼블릭 도메인 또는 CC0</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<div class="modal" id="modal" aria-hidden="true">
+  <div class="modal-bg" data-close></div>
+  <div class="modal-card" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <button class="modal-close" data-close aria-label="닫기">✕</button>
+    <div class="modal-media">
+      <img id="mImg" alt="" />
+      <div class="cap"><b id="mArtTitle"></b><span id="mArtMeta"></span><br /><a id="mArtSrc" href="#" target="_blank" rel="noopener">Wikimedia Commons 원본 보기</a></div>
+    </div>
+    <div class="modal-body" id="mBody">
+      <div class="mbadges"><span class="mbadge p" id="mGen"></span><span class="mbadge v" id="mVerse"></span></div>
+      <h2 id="mTitle"></h2>
+      <p class="msub" id="mSub"></p>
+      <p class="mera" id="mEra"></p>
+      <div class="mstory" id="mStory"></div>
+      <blockquote class="key"><p id="mKeyText"></p><cite id="mKeyRef"></cite></blockquote>
+      <div class="mrefs">
+        <h3>구약의 자리 · 관련 본문</h3>
+        <ul id="mOt"></ul>
+        <p class="mbooks">이 시대에 읽는 성경 · <b id="mBooks"></b></p>
+      </div>
+      <div class="mnav">
+        <button id="mPrev">← 이전 장면</button>
+        <span id="mPos"></span>
+        <button id="mNext">다음 장면 →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<button class="totop" id="toTop" aria-label="맨 위로"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
+
+<script src="data.js"></script>
+<script>
+(function(){
+  var $ = function(s, r){ return (r||document).querySelector(s); };
+  var $$ = function(s, r){ return Array.prototype.slice.call((r||document).querySelectorAll(s)); };
+
+  /* ---------- theme ---------- */
+  var root = document.documentElement;
+  try { var saved = localStorage.getItem('mg-theme'); if (saved) root.dataset.theme = saved; } catch(e){}
+  function paintTheme(){
+    var dark = root.dataset.theme === 'dark';
+    $('#themeIcon').innerHTML = dark
+      ? '<path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/>'
+      : '<circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.6M12 18.9v2.6M2.5 12h2.6M18.9 12h2.6M5.2 5.2l1.8 1.8M17 17l1.8 1.8M18.8 5.2L17 7M7 17l-1.8 1.8"/>';
+    document.querySelector('meta[name=theme-color]').setAttribute('content', dark ? '#141008' : '#1b1410');
+  }
+  paintTheme();
+  $('#theme').addEventListener('click', function(){
+    root.dataset.theme = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    try { localStorage.setItem('mg-theme', root.dataset.theme); } catch(e){}
+    paintTheme();
+  });
+
+  /* ---------- structure ---------- */
+  var byId = {};
+  SCENES.forEach(function(s){ byId[s.id] = s; });
+
+  var periodWrap = $('#periods');
+  [1,2,3].forEach(function(p){
+    var P = PERIODS[p];
+    var names = GENERATIONS[p];
+    var cards = SCENES.filter(function(s){ return s.period === p; });
+    var namesHtml = names.map(function(n){
+      var target = cards.find(function(c){
+        return c.title.indexOf(n) === 0 || c.title.indexOf(n) > -1 || (c.sceneNames||[]).indexOf(n) > -1;
+      });
+      return '<li><button type="button" data-scene="' + (target ? target.id : '') + '" data-period="' + p + '">' + n + '</button></li>';
+    }).join('');
+    var el = document.createElement('article');
+    el.className = 'period';
+    el.style.setProperty('--pc', P.color);
+    el.innerHTML =
+      '<span class="pno">' + p + '</span>' +
+      '<h3>' + P.name + ' · ' + P.range + '</h3>' +
+      '<p class="range">' + names.length + '대 · 스토리 ' + cards.length + '장면</p>' +
+      '<p class="years">' + P.years + '</p>' +
+      '<p class="pdesc">' + P.desc + '</p>' +
+      '<ul class="gens">' + namesHtml + '</ul>';
+    periodWrap.appendChild(el);
+  });
+
+  // name chip → matching scene by explicit map (names that differ from card titles)
+  var NAME_TO_SCENE = {
+    '아브라함':'abraham','이삭':'isaac','야곱':'jacob','유다':'judah-tamar','베레스':'perez','헤스론':'perez','람':'perez',
+    '아미나답':'nahshon','나손':'nahshon','살몬':'rahab','보아스':'ruth','오벳':'jesse','이새':'jesse','다윗':'david',
+    '솔로몬':'solomon','르호보암':'rehoboam','아비야':'asa','아사':'asa','여호사밧':'jehoshaphat','요람':'joram',
+    '웃시야':'uzziah','요담':'ahaz','아하스':'ahaz','히스기야':'hezekiah','므낫세':'manasseh','아몬':'manasseh','요시야':'josiah',
+    '여고냐':'jeconiah','스알디엘':'zerubbabel','스룹바벨':'zerubbabel','아비훗':'intertestamental','엘리아김':'intertestamental',
+    '아소르':'intertestamental','사독':'intertestamental','아킴':'intertestamental','엘리웃':'intertestamental',
+    '엘르아살':'intertestamental','맛단':'intertestamental','요셉':'jesus','예수':'jesus'
+  };
+  $$('#periods .gens button').forEach(function(b){
+    var name = b.textContent.trim();
+    var id = NAME_TO_SCENE[name];
+    if (id) b.dataset.scene = id;
+    b.addEventListener('click', function(){
+      if (b.dataset.scene) openScene(b.dataset.scene);
+    });
+  });
+
+  /* ---------- bridge ---------- */
+  var bridge = $('#bridge');
+  BRIDGE.forEach(function(b, i){
+    var d = document.createElement('div');
+    d.innerHTML = '<span class="bn">' + b.name + '</span><span class="bb">' + b.books + '</span><span class="bt">' + b.note + '</span>';
+    bridge.appendChild(d);
+  });
+
+  /* ---------- women ---------- */
+  var wg = $('#womenGrid');
+  WOMEN.forEach(function(w){
+    var b = document.createElement('button');
+    b.type = 'button'; b.className = 'wcard';
+    b.innerHTML = '<span class="wn">' + w.name + '</span><span class="wl">' + w.line + '</span><span class="wd">' + w.note + '</span>';
+    b.addEventListener('click', function(){ openScene(w.scene); });
+    wg.appendChild(b);
+  });
+
+  /* ---------- cards ---------- */
+  var groups = $('#groups');
+  [1,2,3].forEach(function(p){
+    var P = PERIODS[p];
+    var sec = document.createElement('section');
+    sec.className = 'pgroup'; sec.id = 'p' + p;
+    sec.style.setProperty('--pc', P.color);
+    sec.innerHTML =
+      '<div class="pgroup-head"><span class="bar"></span><span class="gno">' + p + '</span>' +
+      '<h2>' + P.name + ' · ' + P.range + '</h2><span class="gr">' + P.years + '</span></div>' +
+      '<div class="cards" data-period="' + p + '"></div>';
+    groups.appendChild(sec);
+    var grid = $('.cards', sec);
+    SCENES.filter(function(s){ return s.period === p; }).forEach(function(s){ grid.appendChild(makeCard(s)); });
+  });
+
+  function esc(t){ return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
+
+  function makeCard(s){
+    var a = document.createElement('article');
+    a.className = 'card';
+    a.tabIndex = 0;
+    a.dataset.id = s.id;
+    a.dataset.period = s.period;
+    a.dataset.women = s.women ? '1' : '0';
+    a.style.setProperty('--pc', PERIODS[s.period].color);
+    a.setAttribute('role', 'button');
+    a.setAttribute('aria-label', s.title + ' — ' + s.subtitle + ' 자세히 보기');
+    a.innerHTML =
+      '<div class="card-img">' +
+        '<img src="' + s.image + '" alt="' + esc(s.art.title) + ' — ' + esc(s.art.artist) + '" loading="lazy" style="object-position:' + s.focus + '">' +
+        '<span class="gen">' + s.genLabel + '</span>' +
+        (s.women ? '<span class="wbadge">족보 속 여인</span>' : '') +
+        '<span class="cnum">' + String(s.no).padStart(2,'0') + ' / 24</span>' +
+      '</div>' +
+      '<div class="card-body">' +
+        '<span class="vchip">' + s.verse + '</span>' +
+        '<h3>' + esc(s.title) + '</h3>' +
+        '<p class="csub">' + esc(s.subtitle) + '</p>' +
+        '<p class="csum">' + esc(s.summary) + '</p>' +
+        '<p class="crefs">' + s.ot.join(' · ') + '</p>' +
+      '</div>';
+    a.addEventListener('click', function(){ openScene(s.id); });
+    a.addEventListener('keydown', function(e){
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); openScene(s.id); }
+    });
+    return a;
+  }
+
+  /* ---------- filtering ---------- */
+  var state = { filter: 'all', q: '' };
+  var chips = $$('.filters .chip');
+
+  function apply(){
+    var q = state.q.trim().toLowerCase().replace(/\s+/g, '');
+    var visible = 0;
+    SCENES.forEach(function(s){
+      var card = document.querySelector('.card[data-id="' + s.id + '"]');
+      var okPeriod = state.filter === 'all' ? true
+        : state.filter === 'women' ? !!s.women
+        : String(s.period) === state.filter;
+      var hay = (s.title + s.subtitle + s.summary + s.era + s.genLabel + s.books.join('') + s.ot.join('') + s.story.join('') + s.key.text).toLowerCase().replace(/\s+/g,'');
+      var okQ = !q || hay.indexOf(q) > -1;
+      var show = okPeriod && okQ;
+      card.style.display = show ? '' : 'none';
+      if (show) visible++;
+    });
+    [1,2,3].forEach(function(p){
+      var any = $$('.cards[data-period="' + p + '"] .card').some(function(c){ return c.style.display !== 'none'; });
+      $('#p' + p).style.display = any ? '' : 'none';
+    });
+    $('#visibleCount').textContent = visible;
+    $('#empty').style.display = visible ? 'none' : 'block';
+  }
+
+  chips.forEach(function(ch){
+    ch.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed', 'false'); });
+      ch.setAttribute('aria-pressed', 'true');
+      state.filter = ch.dataset.filter;
+      apply();
+    });
+  });
+  var timer;
+  $('#q').addEventListener('input', function(e){
+    clearTimeout(timer);
+    timer = setTimeout(function(){ state.q = e.target.value; apply(); }, 140);
+  });
+
+  /* ---------- passage ---------- */
+  var pl = $('#passageList');
+  MATTHEW_TEXT.forEach(function(v){
+    var li = document.createElement('li');
+    if (v.mark) li.className = v.mark;
+    var mark = '';
+    if (v.mark === 'start') mark = '<span class="mark">족보의 시작</span>';
+    if (v.mark === 'p1end') mark = '<span class="mark">1기 14대 끝</span>';
+    if (v.mark === 'p2end') mark = '<span class="mark">2기 14대 끝 · 포로</span>';
+    if (v.mark === 'p3start') mark = '<span class="mark">3기 시작</span>';
+    if (v.mark === 'summary') mark = '<span class="mark">3 × 14</span>';
+    li.innerHTML = '<sup>' + v.v + '</sup>' + esc(v.t) + mark;
+    pl.appendChild(li);
+  });
+
+  /* ---------- modal ---------- */
+  var modal = $('#modal');
+  var lastFocus = null;
+  var current = -1;
+
+  function openScene(id){
+    var s = byId[id];
+    if (!s) return;
+    current = SCENES.indexOf(s);
+    lastFocus = document.activeElement;
+    $('#mImg').src = s.image;
+    $('#mImg').alt = s.art.title + ' — ' + s.art.artist;
+    $('#mImg').style.objectPosition = s.focus;
+    $('#mArtTitle').textContent = s.art.title;
+    $('#mArtMeta').textContent = s.art.artist + ' · ' + s.art.year + ' · ' + s.art.medium;
+    $('#mArtSrc').href = s.art.source;
+    $('#mGen').textContent = s.genLabel;
+    $('#mGen').style.setProperty('--pc', PERIODS[s.period].color);
+    $('#mVerse').textContent = s.verse;
+    $('#mTitle').textContent = s.title;
+    $('#mSub').textContent = s.subtitle;
+    $('#mEra').textContent = s.era;
+    $('#mStory').innerHTML = s.story.map(function(p){ return '<p>' + esc(p) + '</p>'; }).join('');
+    $('#mKeyText').textContent = '“' + s.key.text + '”';
+    $('#mKeyRef').textContent = s.key.ref;
+    $('#mOt').innerHTML = s.ot.map(function(r){ return '<li>' + esc(r) + '</li>'; }).join('');
+    $('#mBooks').textContent = s.books.join(' · ');
+    $('#mPos').textContent = (current + 1) + ' / ' + SCENES.length;
+    $('#mPrev').disabled = current === 0;
+    $('#mNext').disabled = current === SCENES.length - 1;
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    $('#mBody').scrollTop = 0;
+    $('.modal-close').focus({ preventScroll: true });
+    try { history.replaceState(null, '', '#' + s.id); } catch(e){}
+  }
+
+  function closeModal(){
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    try { history.replaceState(null, '', location.pathname + location.search); } catch(e){}
+    if (lastFocus && lastFocus.focus) lastFocus.focus({ preventScroll: true });
+  }
+
+  $$('[data-close]').forEach(function(el){ el.addEventListener('click', closeModal); });
+  $('#mPrev').addEventListener('click', function(){ if (current > 0) openScene(SCENES[current - 1].id); });
+  $('#mNext').addEventListener('click', function(){ if (current < SCENES.length - 1) openScene(SCENES[current + 1].id); });
+  document.addEventListener('keydown', function(e){
+    if (modal.getAttribute('aria-hidden') === 'false'){
+      if (e.key === 'Escape') closeModal();
+      if (e.key === 'ArrowLeft' && current > 0) openScene(SCENES[current - 1].id);
+      if (e.key === 'ArrowRight' && current < SCENES.length - 1) openScene(SCENES[current + 1].id);
+    }
+  });
+
+  if (location.hash && byId[location.hash.slice(1)]) {
+    setTimeout(function(){ openScene(location.hash.slice(1)); }, 150);
+  }
+
+  /* ---------- misc ---------- */
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 700);
+  }, { passive: true });
+  toTop.addEventListener('click', function(){ window.scrollTo({ top: 0, behavior: 'smooth' }); });
+
+  apply();
+})();
+</script>
+</body>
+</html>

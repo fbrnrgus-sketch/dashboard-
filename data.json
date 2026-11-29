@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T22:58:44+09:00",
+ "generated_at": "2026-11-29T23:20:00+09:00",
  "owner_label": "나이스",
  "dates": [
   "2026-11-18",
@@ -1303,6 +1303,21 @@
  "waiting": [],
  "privacy_note": "공개 페이지입니다. 전화번호·주소·계정·금액 등 민감 정보는 넣지 않고, 요청과 실행 결과만 요약해 표시합니다.",
  "library": [
+  {
+   "id": "matthew-genealogy",
+   "title": "마태복음 1장 구약 스토리보드",
+   "category": "성경 스토리보드",
+   "icon": "📜",
+   "description": "마태복음 1장 족보를 3기 14대 구조로 풀어, 아브라함부터 예수까지 24개 장면과 성화 24점, 관련 성경 본문을 한 화면에서 따라갑니다.",
+   "tags": [
+    "족보",
+    "구약",
+    "성화"
+   ],
+   "url": "./matthew-genealogy/",
+   "access": "public",
+   "created_at": "2026-11-29"
+  },
   {
    "id": "jesus-journey",
    "title": "예수님 생애 여정 3D 지도",
