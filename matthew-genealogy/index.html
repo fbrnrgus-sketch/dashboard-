@@ -74,14 +74,14 @@ a:hover{text-decoration:underline}
 .hero::before{
   content:"";position:absolute;inset:0;z-index:-2;
   background:url("assets/01-abraham.jpg") center 38%/cover no-repeat;
-  filter:sepia(.5) contrast(.95) brightness(.62);
+  filter:sepia(.35) contrast(1.02) brightness(.82);
   transform:scale(1.03);
 }
 .hero::after{
   content:"";position:absolute;inset:0;z-index:-1;
   background:
     radial-gradient(120% 90% at 78% 10%,rgba(216,171,99,.22),transparent 55%),
-    linear-gradient(180deg,rgba(16,10,6,.72) 0%,rgba(16,10,6,.55) 45%,rgba(16,10,6,.92) 100%),
+    linear-gradient(180deg,rgba(16,10,6,.62) 0%,rgba(16,10,6,.42) 45%,rgba(16,10,6,.9) 100%),
     linear-gradient(90deg,rgba(16,10,6,.86),rgba(16,10,6,.35) 70%);
 }
 .hero-top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:22px 0 0}
@@ -116,23 +116,23 @@ a:hover{text-decoration:underline}
   border-bottom:1px solid var(--line);backdrop-filter:blur(14px) saturate(1.1);
 }
 .toolbar-inner{display:flex;align-items:center;gap:14px;padding:10px 0;flex-wrap:wrap}
-.tb-title{font-family:var(--serif);font-weight:600;font-size:.95rem;white-space:nowrap;margin-right:2px}
+.tb-title{font-family:var(--serif);font-weight:600;font-size:.92rem;white-space:nowrap;margin-right:2px}
 .tb-title span{color:var(--muted);font-weight:400;font-size:.8rem;margin-left:6px}
 .filters{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;flex:1;padding:2px}
 .filters::-webkit-scrollbar{display:none}
 .chip{
-  flex:none;padding:7px 13px;border-radius:999px;border:1px solid var(--line2);
-  font-size:.82rem;color:var(--ink2);background:transparent;transition:.18s;white-space:nowrap;
+  flex:none;padding:6px 11px;border-radius:999px;border:1px solid var(--line2);
+  font-size:.79rem;color:var(--ink2);background:transparent;transition:.18s;white-space:nowrap;letter-spacing:-.01em;
 }
 .chip:hover{border-color:var(--gold);color:var(--ink)}
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--paper2);border-color:var(--ink)}
 .chip .c{opacity:.55;font-size:.75em;margin-left:5px}
 .search{position:relative;flex:none}
 .search input{
-  width:190px;padding:8px 12px 8px 32px;border-radius:999px;border:1px solid var(--line2);
+  width:172px;padding:8px 12px 8px 32px;border-radius:999px;border:1px solid var(--line2);
   background:var(--paper);color:var(--ink);font-size:.84rem;outline:none;transition:.2s;
 }
-.search input:focus{border-color:var(--gold);box-shadow:0 0 0 3px #b0844222;width:230px}
+.search input:focus{border-color:var(--gold);box-shadow:0 0 0 3px #b0844222;width:205px}
 .search svg{position:absolute;left:11px;top:50%;transform:translateY(-50%);width:14px;height:14px;stroke:var(--muted);fill:none;stroke-width:2}
 .icon-btn{width:36px;height:36px;border-radius:50%;border:1px solid var(--line2);display:grid;place-items:center;transition:.2s}
 .icon-btn:hover{border-color:var(--gold);background:var(--paper3)}
@@ -203,7 +203,7 @@ section{padding:clamp(46px,7vw,86px) 0}
 .wcard .wd{font-size:.78rem;color:var(--ink2);line-height:1.6;margin-top:2px}
 
 /* board */
-.board-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:26px}
+.board-head{display:flex;align-items:flex-end;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-bottom:14px}
 .count-line{font-size:.84rem;color:var(--muted)}
 .count-line b{color:var(--ink);font-weight:600}
 .pgroup{margin-bottom:46px;scroll-margin-top:80px}
@@ -330,6 +330,7 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
 .totop.show{opacity:1;pointer-events:auto}
 .totop svg{width:16px;height:16px;stroke:var(--ink2);fill:none;stroke-width:2}
 
+@media(max-width:1520px){ .tb-title span{display:none} }
 @media(max-width:980px){
   .periods{grid-template-columns:1fr}
   .women-grid{grid-template-columns:repeat(3,1fr)}
@@ -382,7 +383,7 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
     <div class="hero-body">
       <p class="eyebrow">마태복음 1장 1~17절 · 족보 스토리보드</p>
       <h1>마태복음 1장,<br><em>구약의 긴 이야기</em>가 한 줄로</h1>
-      <p class="lede">아브라함에서 예수까지. 족보에 적힌 42개의 이름 뒤에는 부르심과 노예 생활, 왕국과 분열, 예언과 포로, 그리고 400년의 침묵이 겹쳐 있습니다. 24개의 장면과 성화로 그 역사를 한 장면씩 따라갑니다.</p>
+      <p class="lede">아브라함에서 예수까지. 42대의 족보 뒤에는 부르심과 노예 생활, 왕국과 분열, 예언과 포로, 그리고 400년의 침묵이 겹쳐 있습니다. 24개의 장면과 성화로 그 역사를 한 장면씩 따라갑니다.</p>
       <ul class="stats">
         <li><b>3기</b> 14대씩</li>
         <li><b>24</b> 스토리 장면</li>
@@ -406,10 +407,10 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
     <div class="tb-title">마태복음 1장 족보 <span>3기 14대 · 24장면</span></div>
     <div class="filters" role="group" aria-label="시대 필터">
       <button class="chip" data-filter="all" aria-pressed="true">전체 <span class="c">24</span></button>
-      <button class="chip" data-filter="1" aria-pressed="false">제1기 · 아브라함~다윗 <span class="c">10</span></button>
-      <button class="chip" data-filter="2" aria-pressed="false">제2기 · 솔로몬~포로 <span class="c">11</span></button>
-      <button class="chip" data-filter="3" aria-pressed="false">제3기 · 귀환~예수님 <span class="c">3</span></button>
-      <button class="chip" data-filter="women" aria-pressed="false">족보 속 다섯 여인 <span class="c">5</span></button>
+      <button class="chip" data-filter="1" aria-pressed="false" title="제1기 아브라함에서 다윗까지">제1기 아브라함~다윗 <span class="c">10</span></button>
+      <button class="chip" data-filter="2" aria-pressed="false" title="제2기 솔로몬에서 바벨론 포로까지">제2기 솔로몬~포로 <span class="c">11</span></button>
+      <button class="chip" data-filter="3" aria-pressed="false" title="제3기 바벨론 포로 이후에서 예수 그리스도까지">제3기 귀환~예수님 <span class="c">3</span></button>
+      <button class="chip" data-filter="women" aria-pressed="false">다섯 여인 <span class="c">5</span></button>
     </div>
     <div class="search">
       <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>

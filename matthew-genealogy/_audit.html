@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>audit harness</title>
+<style>
+  body{margin:0;background:#222;color:#ddd;font:13px/1.5 system-ui,sans-serif}
+  #stage{position:absolute;left:0;top:0;background:#fff;overflow:hidden}
+  #stage iframe{width:100%;height:100%;border:0;display:block}
+  #out{position:absolute;left:410px;top:0;right:0;padding:12px;white-space:pre-wrap;font-family:ui-monospace,monospace;font-size:12px}
+</style>
+</head>
+<body>
+<div id="stage"><iframe id="f"></iframe></div>
+<pre id="out">loading…</pre>
+<script>
+(function(){
+  var q = new URLSearchParams(location.search);
+  var w = parseInt(q.get('w') || '390', 10);
+  var h = parseInt(q.get('h') || '844', 10);
+  var scene = q.get('scene') || '';
+  var scrollTo = parseInt(q.get('scroll') || '0', 10);
+  var stage = document.getElementById('stage');
+  stage.style.width = w + 'px';
+  stage.style.height = h + 'px';
+  var out = document.getElementById('out');
+  out.textContent = 'size ' + w + 'x' + h + ' scene=' + scene + '\nloading…';
+
+  fetch('./', {cache:'no-store'}).then(function(r){ return r.text(); }).then(function(html){
+    var audit = '<scr' + 'ipt>' +
+      'window.__errs=[];' +
+      'window.addEventListener("error",function(e){window.__errs.push(String(e.message)+" @"+String(e.filename||"").split("/").pop()+":"+e.lineno)});' +
+      'window.addEventListener("unhandledrejection",function(e){window.__errs.push("rejection:"+e.reason)});' +
+      'window.addEventListener("load",function(){var b=[];for(var i=0;i<document.images.length;i++){var m=document.images[i];if(m.complete&&m.naturalWidth===0)b.push(m.alt)}window.__broken=b;});' +
+      '</scr' + 'ipt>';
+    var doc = html.replace('<head>', '<head>' + audit);
+    var f = document.getElementById('f');
+    f.onload = function(){
+      setTimeout(function(){
+        var win = f.contentWindow, d = win.document;
+        if (scene) {
+          var card = d.querySelector('.card[data-id="' + scene + '"]');
+          if (card) card.click();
+        }
+        if (scrollTo) win.scrollTo(0, scrollTo);
+        setTimeout(function(){
+          var info = {
+            errors: win.__errs || ['(no collector)'],
+            innerWidth: win.innerWidth,
+            innerHeight: win.innerHeight,
+            docScrollWidth: d.documentElement.scrollWidth,
+            horizontalOverflow: d.documentElement.scrollWidth > win.innerWidth + 1,
+            cards: d.querySelectorAll('.card').length,
+            visibleCards: [].filter.call(d.querySelectorAll('.card'), function(c){ return c.offsetParent !== null; }).length,
+            firstCardWidth: d.querySelector('.card') ? Math.round(d.querySelector('.card').getBoundingClientRect().width) : null,
+            toolbarHeight: Math.round(d.querySelector('.toolbar').getBoundingClientRect().height),
+            brokenVisible: win.__broken || [],
+            modalOpen: d.querySelector('.modal').getAttribute('aria-hidden'),
+            modalCard: d.querySelector('.modal-card').getBoundingClientRect(),
+            bodyScrollW: d.body.scrollWidth
+          };
+          out.textContent = 'size ' + w + 'x' + h + ' scene=' + scene + '\n' + JSON.stringify(info, null, 1);
+        }, 700);
+      }, 900);
+    };
+    f.srcdoc = doc;
+  });
+})();
+</script>
+</body>
+</html>
