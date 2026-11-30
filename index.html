@@ -675,7 +675,7 @@ function renderEnglish(){
       <span class="body">
         <span class="en">${esc(p.en || "")}${p.pron ? `<span class="pron">(${esc(p.pron)})</span>` : ""}</span>
         <span class="kr">${esc(p.kr || "")}</span>
-        ${p.tip ? `<span class="tip"><b>TIP</b>${esc(p.tip)}</span>` : ""}
+        ${p.tip ? `<span class="tip"><b>TIP</b> ${esc(p.tip)}</span>` : ""}
       </span>
     </li>`).join("");
   if (posEl) posEl.textContent = `${start + 1}–${start + items.length}번 문장 · ${setCount}일 순환 · 매일 자정에 다음 5문장`;
