@@ -336,7 +336,7 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
 .hlabel{font-size:.66rem;letter-spacing:.01em;line-height:1.5;padding:3px 6px;border-radius:5px;text-align:center;color:var(--ink);background:transparent;border:1px solid var(--line2);align-self:start;word-break:keep-all}
 .hlabel.bible{background:color-mix(in srgb,var(--gold) 20%,transparent);border-color:color-mix(in srgb,var(--gold) 45%,transparent)}
 .hlabel.ext{background:color-mix(in srgb,var(--p3) 16%,transparent);border-color:color-mix(in srgb,var(--p3) 40%,transparent)}
-.hlabel.note{border-style:dashed;color:var(--muted)}
+.hlabel.hnote{border-style:dashed;color:var(--muted)}
 .mrow p{margin:0;font-size:.85rem;line-height:1.82;color:var(--ink2)}
 .mrow p b{color:var(--ink);font-weight:600}
 .hlinks{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:10px 14px 12px;border-top:1px dashed var(--line);background:color-mix(in srgb,var(--paper2) 60%,transparent)}
@@ -489,7 +489,7 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
       <div class="hist-legend">
         <span class="lg"><span class="hlabel bible">성경</span><span class="tx">성경 본문이 전하는 내용</span></span>
         <span class="lg"><span class="hlabel ext">성경 밖<br>사료·고고학</span><span class="tx">고대 문서·비문·발굴 자료</span></span>
-        <span class="lg"><span class="hlabel note">유의</span><span class="tx">연대나 해석이 갈리는 부분</span></span>
+        <span class="lg"><span class="hlabel hnote">유의</span><span class="tx">연대나 해석이 갈리는 부분</span></span>
       </div>
 
       <div class="bridge" id="bridge" role="group" aria-label="구약의 흐름"></div>
@@ -697,7 +697,7 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
   function histOf(id){
     return (typeof HIST !== 'undefined' && id && HIST[id]) ? HIST[id] : null;
   }
-  var HLAB = { '성경':'bible', '성경 밖 사료·고고학':'ext', '유의':'note' };
+  var HLAB = { '성경':'bible', '성경 밖 사료·고고학':'ext', '유의':'hnote' };
   var HTXT = { '성경':'성경', '성경 밖 사료·고고학':'성경 밖<br>사료·고고학', '유의':'유의' };
   function histHTML(h){
     return '<div class="mhist-head"><h3>역사 배경</h3><span class="when">' + esc(h.when) + '</span></div>' +
