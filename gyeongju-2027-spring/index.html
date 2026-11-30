@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#1b2a4a" />
+<meta name="robots" content="noindex, nofollow" />
+<meta name="description" content="2027년 봄 경주 2박 3일 자가용 여행 계획 — 일자별 코스, 예상 비용, 숙소 후보, 주차·지도 링크." />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232f5bd7'/%3E%3Ctext x='50' y='70' font-size='52' text-anchor='middle' fill='white' font-family='sans-serif'%3E%F0%9F%8C%B8%3C/text%3E%3C/svg%3E" />
+<title>경주 2박 3일 봄 여행 계획 · 2027.4.9~11</title>
+<style>
+  :root{
+    --bg:#eef1f6;
+    --card:#ffffff;
+    --ink:#16233a;
+    --ink-soft:#5b6b85;
+    --ink-faint:#8c99ad;
+    --line:#e3e8f0;
+    --brand:#2f5bd7;
+    --brand-soft:#e8eefc;
+    --done:#12805c;
+    --done-bg:#e3f5ee;
+    --prog:#1f5fd0;
+    --prog-bg:#e4edfd;
+    --wait:#8a6100;
+    --wait-bg:#fdf1d8;
+    --pink:#d9578a;
+    --pink-bg:#fdeaf1;
+    --radius:16px;
+    --shadow:0 1px 2px rgba(22,35,58,.05), 0 8px 24px rgba(22,35,58,.06);
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;padding:0}
+  html{-webkit-text-size-adjust:100%}
+  body{
+    background:var(--bg);
+    color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕",system-ui,sans-serif;
+    -webkit-font-smoothing:antialiased;
+    line-height:1.55;
+    padding-bottom:28px;
+  }
+  a{color:var(--brand);text-decoration:none}
+  .wrap{max-width:760px;margin:0 auto;padding:0 0 8px}
+
+  /* ---------- hero ---------- */
+  header.hero{
+    background:linear-gradient(160deg,#1b2a4a 0%,#2f4f8f 58%,#4b5fbf 100%);
+    color:#fff;
+    padding:calc(16px + env(safe-area-inset-top)) 16px 20px;
+    border-radius:0 0 22px 22px;
+  }
+  .backrow{display:flex;align-items:center;justify-content:space-between;gap:10px}
+  .back{
+    display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:700;
+    color:#dbe5fb;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);
+    padding:5px 10px;border-radius:999px;white-space:nowrap;
+  }
+  .stamp{font-size:11px;font-weight:700;color:#b9c9ee;letter-spacing:.04em;white-space:nowrap}
+  .kicker{margin-top:14px;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#b3c5ec;font-weight:700}
+  h1{font-size:23px;margin:6px 0 6px;letter-spacing:-.5px;line-height:1.3}
+  .sub{font-size:13px;color:#cbd8f4;margin:0}
+  .sub b{color:#fff;font-weight:700}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:8px;margin-top:16px}
+  .stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.14);border-radius:12px;padding:9px 10px}
+  .stat .k{font-size:10.5px;font-weight:700;color:#b9c9ee;letter-spacing:.02em}
+  .stat .v{font-size:15.5px;font-weight:700;color:#fff;letter-spacing:-.3px;margin-top:2px;line-height:1.35}
+  .stat .v small{font-size:11px;font-weight:600;color:#c9d6f2;margin-left:2px}
+
+  /* ---------- jump ---------- */
+  .jump{display:flex;gap:7px;overflow-x:auto;padding:14px 16px 2px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+  .jump::-webkit-scrollbar{display:none}
+  .jump a{
+    flex:0 0 auto;font-size:12.5px;font-weight:700;color:var(--ink-soft);background:var(--card);
+    border:1px solid var(--line);border-radius:999px;padding:7px 12px;white-space:nowrap;
+    box-shadow:0 1px 2px rgba(22,35,58,.04);
+  }
+  .jump a:active{transform:scale(.97)}
+
+  /* ---------- sections ---------- */
+  section{margin:20px 16px 0;scroll-margin-top:10px}
+  .sec-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:0 2px 10px}
+  .sec-head h2{font-size:15.5px;margin:0;letter-spacing:-.25px;display:flex;align-items:center;gap:7px}
+  .sec-head .hint{font-size:11.5px;color:var(--ink-faint);font-weight:600;white-space:nowrap}
+  .card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:15px}
+  .lead{font-size:12.5px;color:var(--ink-soft);margin:0 0 12px;line-height:1.7}
+  .note{font-size:11.5px;color:var(--ink-faint);line-height:1.65;margin:12px 2px 0}
+
+  /* ---------- badges ---------- */
+  .bdg{display:inline-flex;align-items:center;gap:3px;font-size:10px;font-weight:800;letter-spacing:.01em;
+    padding:2px 6px;border-radius:6px;white-space:nowrap;vertical-align:middle}
+  .bdg.ok{background:var(--done-bg);color:var(--done)}
+  .bdg.est{background:var(--wait-bg);color:var(--wait)}
+  .bdg.unk{background:#eceff4;color:#6b7280}
+  .bdg.pk{background:var(--pink-bg);color:#b83a6b}
+
+  /* ---------- table (mobile: stacked rows) ---------- */
+  .tbl{width:100%;border-collapse:collapse;font-size:13px}
+  .tbl caption{text-align:left;font-size:11.5px;color:var(--ink-faint);padding:0 0 8px}
+  .tbl th,.tbl td{padding:9px 9px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+  .tbl thead th{font-size:11px;font-weight:800;color:var(--ink-faint);background:#f7f9fd;border-bottom:1px solid var(--line);letter-spacing:.01em}
+  .tbl thead th:first-child{border-radius:10px 0 0 0}
+  .tbl thead th:last-child{border-radius:0 10px 0 0}
+  .tbl tbody tr:last-child td{border-bottom:0}
+  .tbl td.num,.tbl th.num{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+  .tbl tr.sum td{background:#f4f7fe;font-weight:800;color:var(--ink)}
+  .tbl .it{font-weight:700;letter-spacing:-.15px}
+  .tbl .sub2{display:block;font-size:11px;color:var(--ink-faint);font-weight:500;margin-top:2px;letter-spacing:-.1px}
+  .tbl-narrow{display:none}
+
+  @media (max-width:600px){
+    .tbl{border-collapse:separate;border-spacing:0}
+    .tbl thead{display:none}
+    .tbl tbody tr{display:block;background:#fbfcfe;border:1px solid var(--line);border-radius:12px;margin-bottom:9px;overflow:hidden}
+    .tbl tbody tr:first-child{border-top:1px solid var(--line)}
+    .tbl tbody td{display:flex;gap:10px;align-items:flex-start;border-bottom:1px solid #eef1f7;padding:8px 11px;font-size:12.5px;text-align:left;white-space:normal}
+    .tbl tbody td:last-child{border-bottom:0}
+    .tbl tbody td::before{
+      content:attr(data-l);flex:0 0 62px;font-size:11px;font-weight:800;color:var(--ink-faint);line-height:1.7;
+    }
+    .tbl tbody td.num{text-align:left;justify-content:flex-start}
+    .tbl tbody td.num::before{flex-basis:62px}
+    .tbl tbody td .it{display:inline}
+    .tbl tr.sum td{background:#eaf0fd}
+    .tbl .hide-sm{display:none}
+    .tbl-narrow{display:block;font-size:11px;font-weight:800;color:var(--ink-faint);margin:0 0 6px 2px}
+  }
+
+  /* ---------- day cards ---------- */
+  .days{display:flex;flex-direction:column;gap:12px}
+  .day{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:14px 14px 6px;border-top:3px solid var(--brand)}
+  .day.d1{border-top-color:#2f5bd7}
+  .day.d2{border-top-color:#2eb286}
+  .day.d3{border-top-color:#d9578a}
+  .day-h{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap;padding-bottom:10px;border-bottom:1px solid var(--line)}
+  .day-h .dnum{font-size:11px;font-weight:800;letter-spacing:.06em;color:#fff;background:var(--brand);border-radius:6px;padding:2px 7px}
+  .day.d2 .day-h .dnum{background:#12805c}
+  .day.d3 .day-h .dnum{background:#c04a7a}
+  .day-h .ddate{font-size:14.5px;font-weight:800;letter-spacing:-.25px}
+  .day-h .dtitle{font-size:12px;color:var(--ink-soft);font-weight:600}
+  ol.tl{list-style:none;margin:4px 0 0;padding:0}
+  ol.tl li{position:relative;display:flex;gap:9px;padding:9px 0 9px 2px;border-bottom:1px dashed #edf0f6;font-size:13px}
+  ol.tl li:last-child{border-bottom:0}
+  ol.tl li .tm{flex:0 0 42px;font-size:11.5px;font-weight:800;color:var(--brand);font-variant-numeric:tabular-nums;padding-top:1.5px}
+  .day.d2 ol.tl li .tm{color:#12805c}
+  .day.d3 ol.tl li .tm{color:#c04a7a}
+  ol.tl li .what{flex:1;min-width:0;line-height:1.6;letter-spacing:-.15px}
+  ol.tl li .what b{font-weight:800}
+  ol.tl li .what .m{display:block;font-size:11.5px;color:var(--ink-faint);margin-top:2px;line-height:1.55}
+  ol.tl li.key{background:#f7faff;border-radius:10px;padding-left:8px;padding-right:8px}
+
+  /* ---------- route ---------- */
+  .route{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:12px;font-weight:700;color:var(--ink-soft)}
+  .route .nm{background:#f1f4fa;border-radius:8px;padding:5px 9px;white-space:nowrap}
+  .route .ar{color:#b6c2d6;font-weight:800}
+  .routemeta{display:flex;gap:14px;flex-wrap:wrap;margin-top:12px;font-size:12px;color:var(--ink-soft)}
+  .routemeta b{color:var(--ink);font-weight:800}
+
+  /* ---------- stays ---------- */
+  .stays{display:flex;flex-direction:column;gap:12px}
+  .stay{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+  .stay .ph{position:relative;background:#e9edf5}
+  .stay .ph img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover}
+  .stay .ph .cap{position:absolute;left:8px;bottom:8px;font-size:10px;font-weight:700;color:#fff;background:rgba(22,35,58,.58);border-radius:6px;padding:2px 7px;letter-spacing:-.1px}
+  .stay .ph .pick{position:absolute;left:8px;top:8px;font-size:10px;font-weight:800;color:#fff;background:rgba(18,128,92,.92);border-radius:6px;padding:3px 8px}
+  .stay .bd{padding:13px 14px 14px;display:flex;flex-direction:column;gap:0;flex:1}
+  .stay .nm{font-size:15.5px;font-weight:800;letter-spacing:-.3px;display:flex;align-items:baseline;gap:7px;flex-wrap:wrap}
+  .stay .nm .r{font-size:11px;font-weight:700;color:#8a6100;background:var(--wait-bg);border-radius:6px;padding:2px 6px}
+  .stay .loc{font-size:11.5px;color:var(--ink-faint);margin-top:3px}
+  .stay .price{display:flex;align-items:baseline;gap:7px;flex-wrap:wrap;margin-top:10px}
+  .stay .price b{font-size:19px;font-weight:800;letter-spacing:-.6px}
+  .stay .price span{font-size:11.5px;color:var(--ink-soft)}
+  .chips2{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+  .chips2 .c{font-size:10.5px;font-weight:700;background:#f1f4f9;color:#54637c;border-radius:6px;padding:2.5px 7px}
+  .chips2 .c.g{background:var(--done-bg);color:var(--done)}
+  .stay ul.fx{list-style:none;margin:10px 0 0;padding:0;display:flex;flex-direction:column;gap:5px;font-size:12px;color:var(--ink-soft)}
+  .stay ul.fx li{padding-left:11px;position:relative;line-height:1.6}
+  .stay ul.fx li::before{content:"";position:absolute;left:0;top:8px;width:4px;height:4px;border-radius:50%;background:#c2ccdd}
+  .stay ul.fx li.warn::before{background:#e0a400}
+  .stay .go{margin-top:12px;display:inline-flex;align-items:center;justify-content:center;gap:6px;
+    font-size:12.5px;font-weight:800;color:#fff;background:var(--brand);border-radius:10px;padding:10px 12px;white-space:nowrap}
+  .stay .go::after{content:"\2197"}
+
+  /* ---------- parking / maps ---------- */
+  .grid2{display:grid;grid-template-columns:1fr;gap:10px}
+  .mini{background:#f7f9fd;border:1px solid #e8edf6;border-radius:12px;padding:11px 12px}
+  .mini .t{font-size:13px;font-weight:800;letter-spacing:-.2px;display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+  .mini .d{font-size:11.5px;color:var(--ink-soft);margin-top:3px;line-height:1.6}
+  .maps{display:flex;flex-wrap:wrap;gap:7px;margin-top:2px}
+  .maps a{font-size:12px;font-weight:700;color:#3a5aa8;background:#eef2fb;border:1px solid #e0e7f7;border-radius:999px;padding:7px 11px;white-space:nowrap}
+  .maps a.primary{color:#fff;background:var(--brand);border-color:var(--brand)}
+  .maps a::after{content:"\2197";margin-left:4px;font-size:10.5px}
+
+  /* ---------- tips ---------- */
+  .tipbox{display:flex;flex-direction:column;gap:10px}
+  .tipbox .it{background:#f7f9fd;border-radius:12px;padding:11px 12px;font-size:12.5px;color:var(--ink-soft);line-height:1.7}
+  .tipbox .it b{color:var(--ink);font-weight:800;display:block;margin-bottom:2px;font-size:12.5px}
+  .bloom{display:flex;flex-direction:column;gap:0;margin-top:2px}
+  .bloom .row{display:flex;gap:10px;align-items:baseline;padding:8px 0;border-bottom:1px dashed #edf0f6;font-size:12.5px}
+  .bloom .row:last-child{border-bottom:0}
+  .bloom .row .p{flex:0 0 96px;font-weight:800;color:var(--ink);letter-spacing:-.2px;font-size:12px}
+  .bloom .row .w{flex:1;color:var(--ink-soft)}
+  .bloom .row.now{background:#fdf2f7;border-radius:10px;padding-left:8px;padding-right:8px}
+  .bloom .row.now .p{color:#b83a6b}
+
+  footer{margin:26px 16px 0;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--ink-faint);line-height:1.7}
+  footer b{color:var(--ink-soft)}
+  footer .fl{display:flex;gap:7px;flex-wrap:wrap;margin-top:10px}
+  footer .fl a{font-size:11.5px;font-weight:700;color:#3a5aa8;background:#eef2fb;border:1px solid #e0e7f7;border-radius:999px;padding:6px 10px}
+
+  @media (min-width:560px){
+    header.hero{padding:20px 22px 22px}
+    h1{font-size:26px}
+    .stats{grid-template-columns:repeat(4,1fr)}
+    section{margin:24px 20px 0}
+    .jump{padding:16px 20px 2px}
+    .grid2{grid-template-columns:1fr 1fr}
+    footer{margin:30px 20px 0}
+  }
+  @media (min-width:700px){
+    .stays{gap:14px}
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="hero">
+    <div class="backrow">
+      <a class="back" href="../#library">‹ 만든 자료함</a>
+      <span class="stamp">2026-11-30 기준</span>
+    </div>
+    <div class="kicker">Trip plan · 2027 spring</div>
+    <h1>🌸 경주 2박 3일 봄 여행</h1>
+    <p class="sub"><b>2027년 4월 9일(금)~11일(일)</b> · 자가용 · 서울 서남권(수도권) 출발</p>
+    <div class="stats">
+      <div class="stat"><div class="k">일정</div><div class="v">2박 3일</div></div>
+      <div class="stat"><div class="k">주행</div><div class="v">약 760<small>km</small></div></div>
+      <div class="stat"><div class="k">2인 예상</div><div class="v">약 65<small>만 원</small></div></div>
+      <div class="stat"><div class="k">1인당</div><div class="v">약 32.5<small>만 원</small></div></div>
+    </div>
+  </header>
+
+  <nav class="jump" aria-label="차례">
+    <a href="#summary">한눈에 보기</a>
+    <a href="#course">일자별 코스</a>
+    <a href="#cost">예상 비용</a>
+    <a href="#stay">숙소 후보</a>
+    <a href="#map">주차·지도</a>
+    <a href="#tips">벚꽃·유의점</a>
+  </nav>
+
+  <main>
+
+  <!-- ============ 한눈에 보기 ============ -->
+  <section id="summary">
+    <div class="sec-head">
+      <h2>🧭 한눈에 보는 요약표</h2>
+      <span class="hint">자가용 · 2인 기준</span>
+    </div>
+    <div class="card">
+      <p class="lead">서울 서남권에서 차로 편도 약 340km·4시간 30분 남짓. 첫날은 시내 도보 코스, 둘째 날은 불국사·석굴암과 보문호, 마지막 날은 양동마을을 보고 돌아오는 동선입니다.</p>
+      <p class="tbl-narrow">아래로 넘겨 보세요</p>
+      <table class="tbl">
+        <thead><tr><th>구분</th><th>핵심 일정</th></tr></thead>
+        <tbody>
+          <tr>
+            <td data-l="구분"><span class="it">1일차</span><span class="sub2">4/9 금</span></td>
+            <td data-l="일정">08:00 출발 → 12:30경 도착·황리단길 점심 → 대릉원·천마총 → 첨성대 → 교촌마을·월정교 → 동궁과 월지 야경</td>
+          </tr>
+          <tr>
+            <td data-l="구분"><span class="it">2일차</span><span class="sub2">4/10 토</span></td>
+            <td data-l="일정">조식 → 불국사 → 석굴암 → 보문호 벚꽃길 드라이브·카페 → 황리단길 저녁</td>
+          </tr>
+          <tr>
+            <td data-l="구분"><span class="it">3일차</span><span class="sub2">4/11 일</span></td>
+            <td data-l="일정">양동마을(우천 시 국립경주박물관·무열왕릉) → 시내 점심 → 경주IC 출발 → 귀가</td>
+          </tr>
+          <tr>
+            <td data-l="구분"><span class="it">숙소</span><span class="sub2">2박</span></td>
+            <td data-l="일정">경주 봉황맨션 240,000원(조식 포함·황리단길 도보권)</td>
+          </tr>
+          <tr class="sum">
+            <td data-l="합계"><span class="it">예상 총액</span></td>
+            <td data-l="금액">2인 <b>약 650,000원</b>(1인 325,000원) · 4인 가족 <b>약 120만 원 선</b></td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="note">※ 2026-11-30 조회 기준입니다. 숙소·KTX·주차·입장료는 실제 예약·조회값 또는 공식 요금표, 유류·통행·식비는 추정치입니다(아래 비용표에 구분 표기). <b>아직 아무것도 예약·결제하지 않았습니다.</b></p>
+    </div>
+  </section>
+
+  <!-- ============ 경로 ============ -->
+  <section id="route">
+    <div class="sec-head">
+      <h2>🚗 가는 길</h2>
+      <span class="hint">편도 약 340.1km</span>
+    </div>
+    <div class="card">
+      <div class="route">
+        <span class="nm">서울 서남권</span><span class="ar">→</span>
+        <span class="nm">시흥IC · 수도권제1순환</span><span class="ar">→</span>
+        <span class="nm">영동고속도로</span><span class="ar">→</span>
+        <span class="nm">중부내륙</span><span class="ar">→</span>
+        <span class="nm">상주영천</span><span class="ar">→</span>
+        <span class="nm">경주IC</span>
+      </div>
+      <div class="routemeta">
+        <span>편도 <b>약 340.1km</b></span>
+        <span>예상 <b>4시간 34분</b></span>
+        <span>왕복+현지 <b>약 760km</b></span>
+      </div>
+      <p class="note">주행 시간은 2026-11-30 내비게이션 예측값(교통 상황에 따라 달라짐)입니다. 벚꽃 주말 아침은 수도권 진입 구간이 밀릴 수 있어 08:00 출발을 기준으로 잡았습니다.</p>
+    </div>
+  </section>
+
+  <!-- ============ 일자별 코스 ============ -->
+  <section id="course">
+    <div class="sec-head">
+      <h2>🗓️ 일자별 코스</h2>
+      <span class="hint">시각은 예시</span>
+    </div>
+    <div class="days">
+
+      <article class="day d1">
+        <div class="day-h">
+          <span class="dnum">1일차</span>
+          <span class="ddate">4/9 금</span>
+          <span class="dtitle">도착 + 신라 왕경 도보 코스</span>
+        </div>
+        <ol class="tl">
+          <li class="key"><span class="tm">08:00</span><span class="what"><b>서울 서남권 출발</b><span class="m">시흥IC·수도권제1순환 → 영동 → 중부내륙 → 상주영천 → 경주IC · 편도 약 340.1km, 4시간 34분</span></span></li>
+          <li><span class="tm">12:30</span><span class="what"><b>경주 도착</b> · 주차 후 <b>황리단길 점심</b><span class="m">황남밀면 들깨밀면 11,000원 / 교동집밥 가정식 14,000원 · 2인 약 26,000원</span></span></li>
+          <li><span class="tm">13:40</span><span class="what"><b>대릉원 · 천마총</b><span class="m">공원 무료 · 천마총 내부 3,000원(1인) · 도보 5분</span></span></li>
+          <li><span class="tm">15:00</span><span class="what"><b>첨성대</b><span class="m">무료 · 도보 5분</span></span></li>
+          <li><span class="tm">15:40</span><span class="what"><b>교촌마을 · 월정교</b><span class="m">무료(한복 대여·체험은 별도) · 도보 15분</span></span></li>
+          <li><span class="tm">17:00</span><span class="what"><b>숙소 체크인 · 휴식</b><span class="m">봉황맨션 체크인 15:00~23:00 · 도보 10분</span></span></li>
+          <li><span class="tm">18:00</span><span class="what"><b>저녁 — 황리단길</b><span class="m">소갈비찜·쌈밥 등 1인 20,000~30,000원 · 2인 약 45,000원</span></span></li>
+          <li class="key"><span class="tm">19:30</span><span class="what"><b>동궁과 월지 야경</b><span class="m">입장 3,000원 · 22:00까지, <b>매표 마감 21:30</b> · 일몰 30~60분 전 도착 권장</span></span></li>
+          <li><span class="tm">21:00</span><span class="what"><b>카페 · 야시장 산책 후 숙소</b><span class="m">카페 2인 약 14,000원</span></span></li>
+        </ol>
+      </article>
+
+      <article class="day d2">
+        <div class="day-h">
+          <span class="dnum">2일차</span>
+          <span class="ddate">4/10 토</span>
+          <span class="dtitle">불국사 · 석굴암 + 보문호</span>
+        </div>
+        <ol class="tl">
+          <li><span class="tm">07:30</span><span class="what"><b>숙소 조식</b><span class="m">봉황맨션·아하 스테이는 조식 포함</span></span></li>
+          <li class="key"><span class="tm">08:40</span><span class="what"><b>불국사로 출발 (자차)</b><span class="m">09:00~18:00 · <b>관람료 무료</b> · 주차 2,000원 · 4월 중순 겹벚꽃</span></span></li>
+          <li><span class="tm">11:00</span><span class="what"><b>석굴암</b><span class="m">자차로 이동 · 09:00~18:00 · 무료 · 주차 2,000원</span></span></li>
+          <li><span class="tm">12:30</span><span class="what"><b>점심 — 불국사 앞 산채정식·비빔밥</b><span class="m">2인 약 30,000원</span></span></li>
+          <li><span class="tm">14:00</span><span class="what"><b>보문호 벚꽃길 드라이브 · 산책</b><span class="m">보문관광단지 · 호수 둘레 산책로</span></span></li>
+          <li><span class="tm">15:30</span><span class="what"><b>보문 카페</b><span class="m">호수 전망 · 2인 약 14,000원</span></span></li>
+          <li><span class="tm">17:40</span><span class="what"><b>시내 복귀</b></span></li>
+          <li><span class="tm">18:30</span><span class="what"><b>저녁 — 황리단길</b><span class="m">한우·한정식 1인 25,000~35,000원 · 2인 약 55,000원</span></span></li>
+          <li><span class="tm">20:00</span><span class="what"><b>대릉원 야간 조명 산책</b> 또는 숙소 휴식<span class="m">무료</span></span></li>
+        </ol>
+      </article>
+
+      <article class="day d3">
+        <div class="day-h">
+          <span class="dnum">3일차</span>
+          <span class="ddate">4/11 일</span>
+          <span class="dtitle">양동마을 → 귀가</span>
+        </div>
+        <ol class="tl">
+          <li><span class="tm">07:30</span><span class="what"><b>조식 · 08:30 체크아웃</b><span class="m">체크아웃 11:00 · 짐은 차에 싣고 이동</span></span></li>
+          <li class="key"><span class="tm">08:50</span><span class="what"><b>양동마을로 출발 (자차 약 25분)</b><span class="m">입장 4,000원(1인) · 관가정·향단 중심 2시간</span></span></li>
+          <li><span class="tm">11:40</span><span class="what"><b>시내 복귀</b></span></li>
+          <li><span class="tm">12:30</span><span class="what"><b>점심 — 시내</b><span class="m">교리김밥 2줄 13,000원 + 교리국수 9,000원 등 2인 약 25,000원</span></span></li>
+          <li><span class="tm">13:30</span><span class="what"><b>경주IC 출발 → 귀가</b><span class="m">약 4시간 30분 · 18:00 전후 도착 예상</span></span></li>
+        </ol>
+        <p class="note" style="margin:6px 2px 8px">☔ <b>우천 대안</b> — 양동마을 대신 국립경주박물관(무료, 10:00~18:00) → 무열왕릉(2,000원) → 시내 점심 → 출발. 이동이 짧고 비가 와도 무리가 없습니다.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- ============ 비용 ============ -->
+  <section id="cost">
+    <div class="sec-head">
+      <h2>💰 예상 비용</h2>
+      <span class="hint">2인 vs 4인 가족</span>
+    </div>
+    <div class="card">
+      <p class="lead">숙소는 봉황맨션(2박·조식 포함) 기준입니다. <span class="bdg ok">확정</span>은 실제 조회값이나 공식 요금표, <span class="bdg est">추정</span>은 요금 체계·시세로 계산한 값입니다.</p>
+      <p class="tbl-narrow">아래로 넘겨 보세요</p>
+      <table class="tbl">
+        <thead>
+          <tr>
+            <th>항목</th>
+            <th class="num">2인</th>
+            <th class="num">4인 가족</th>
+            <th>근거</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td data-l="항목"><span class="it">유류비</span><span class="sub2">왕복+현지 약 760km</span></td>
+            <td class="num" data-l="2인">약 95,000원</td>
+            <td class="num" data-l="4인">약 95,000원</td>
+            <td data-l="근거"><span class="bdg est">추정</span> 12~14km/L · 1,650원/L</td>
+          </tr>
+          <tr>
+            <td data-l="항목"><span class="it">고속도로 통행료</span><span class="sub2">왕복, 1종</span></td>
+            <td class="num" data-l="2인">약 38,000원</td>
+            <td class="num" data-l="4인">약 38,000원</td>
+            <td data-l="근거"><span class="bdg est">추정</span> 구간 요금 합산</td>
+          </tr>
+          <tr>
+            <td data-l="항목"><span class="it">주차비</span><span class="sub2">불국사·석굴암 등</span></td>
+            <td class="num" data-l="2인">약 12,000원</td>
+            <td class="num" data-l="4인">약 12,000원</td>
+            <td data-l="근거"><span class="bdg est">추정</span> 불국사·석굴암 각 2,000원</td>
+          </tr>
+          <tr>
+            <td data-l="항목"><span class="it">숙소 2박</span><span class="sub2">봉황맨션 · 조식 포함</span></td>
+            <td class="num" data-l="2인">240,000원</td>
+            <td class="num" data-l="4인">300,000~558,000원</td>
+            <td data-l="근거"><span class="bdg ok">확정</span> 실조회 · 4인은 패밀리룸/콰드러플룸</td>
+          </tr>
+          <tr>
+            <td data-l="항목"><span class="it">식비</span><span class="sub2">6끼 + 카페·간식</span></td>
+            <td class="num" data-l="2인">약 215,000원</td>
+            <td class="num" data-l="4인">약 400,000원</td>
+            <td data-l="근거"><span class="bdg est">추정</span> 실제 메뉴가 기준</td>
+          </tr>
+          <tr>
+            <td data-l="항목"><span class="it">입장료</span><span class="sub2">천마총·동궁과월지·양동마을</span></td>
+            <td class="num" data-l="2인">20,000원</td>
+            <td class="num" data-l="4인">40,000원</td>
+            <td data-l="근거"><span class="bdg ok">확정</span> 공식 요금표 3,000+3,000+4,000원</td>
+          </tr>
+          <tr>
+            <td data-l="항목"><span class="it">기타·여유비</span><span class="sub2">편의점·기념품</span></td>
+            <td class="num" data-l="2인">30,000원</td>
+            <td class="num" data-l="4인">50,000원</td>
+            <td data-l="근거"><span class="bdg est">추정</span></td>
+          </tr>
+          <tr class="sum">
+            <td data-l="합계"><span class="it">합계</span></td>
+            <td class="num" data-l="2인">약 650,000원</td>
+            <td class="num" data-l="4인">약 935,000~1,193,000원</td>
+            <td data-l="1인당">2인 325,000원 / 4인 234,000~298,000원</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="grid2" style="margin-top:14px">
+        <div class="mini">
+          <div class="t">👥 2인 기준 <span class="bdg pk">추천</span></div>
+          <div class="d">봉황맨션 더블·트윈룸 1실 · <b>총 65만 원</b>, 1인 약 32.5만 원.</div>
+        </div>
+        <div class="mini">
+          <div class="t">👨‍👩‍👧‍👦 4인 가족</div>
+          <div class="d">유류·통행료는 그대로. 숙소를 <b>봉황맨션 패밀리룸(2박 300,000원)</b>으로 잡으면 약 94만 원, <b>코모도 콰드러플룸(2박 558,000원)</b>이면 약 120만 원 선입니다.</div>
+        </div>
+      </div>
+      <p class="note">💡 자가용이라 KTX 왕복(2인 171,600원)과 시내 택시·버스 비용이 빠져, 열차로 다닐 때보다 2인 기준 약 13만 원이 줄어듭니다. 4인으로 늘려도 차량 비용은 그대로라 1인당 부담이 크게 내려갑니다.</p>
+    </div>
+  </section>
+
+  <!-- ============ 숙소 ============ -->
+  <section id="stay">
+    <div class="sec-head">
+      <h2>🏨 숙소 후보 3곳</h2>
+      <span class="hint">Booking.com 2박 세금 포함</span>
+    </div>
+    <div class="stays">
+
+      <article class="stay">
+        <div class="ph">
+          <span class="pick">추천 · 가성비</span>
+          <img src="./assets/bonghwang-mansion.jpg" alt="경주 봉황맨션 조식 공간 대표 이미지" width="1024" height="768" loading="lazy" />
+          <span class="cap">대표 이미지(조식 공간)</span>
+        </div>
+        <div class="bd">
+          <div class="nm">경주 봉황맨션 <span class="r">★ 9.0 / 1,801</span></div>
+          <div class="loc">황리단길 초입 · 대릉원 도보 550m · 첨성대 1.3km · 동궁과 월지 1.7km</div>
+          <div class="price"><b>240,000원</b><span>/ 2박 (1박 120,000원)</span></div>
+          <div class="chips2">
+            <span class="c g">조식 포함</span>
+            <span class="c g">4/2까지 무료취소</span>
+            <span class="c">3/31까지 결제 없음</span>
+            <span class="c">위치 9.8</span>
+          </div>
+          <ul class="fx">
+            <li>더블·트윈룸 24㎡, 전용 욕실 · 2인 1실 기준</li>
+            <li>체크인 15:00~23:00 / 체크아웃 11:00</li>
+            <li>4인 패밀리룸(싱글+더블) <b>2박 300,000원</b></li>
+            <li>엑스트라 베드·유아용 침대 없음</li>
+          </ul>
+          <a class="go" href="https://www.booking.com/hotel/kr/gyeongjubonghwangmaensyeonbongwhangmansion.ko.html" target="_blank" rel="noopener noreferrer">Booking.com에서 보기</a>
+        </div>
+      </article>
+
+      <article class="stay">
+        <div class="ph">
+          <img src="./assets/ahastay.jpg" alt="아하 스테이 공용 공간 대표 이미지" width="576" height="768" loading="lazy" />
+          <span class="cap">대표 이미지(공용 공간)</span>
+        </div>
+        <div class="bd">
+          <div class="nm">아하 스테이 <span class="r">★ 9.3 / 1,290</span></div>
+          <div class="loc">황리단길 초근접 · 대릉원 800m · 첨성대 1.5km</div>
+          <div class="price"><b>352,350원</b><span>/ 2박 · Genius 10% 적용</span></div>
+          <div class="chips2">
+            <span class="c g">조식 포함</span>
+            <span class="c g">4/2까지 무료취소</span>
+            <span class="c">무료 주차</span>
+            <span class="c">청결 9.5</span>
+          </div>
+          <ul class="fx">
+            <li>더블룸 18㎡, 전용 욕실 · 도시 전망</li>
+            <li>비회원가는 2박 391,500원(Genius 가입 시 352,350원)</li>
+            <li>엑스트라 베드 1인 1박 30,000원</li>
+          </ul>
+          <a class="go" href="https://www.booking.com/hotel/kr/hstay.ko.html" target="_blank" rel="noopener noreferrer">Booking.com에서 보기</a>
+        </div>
+      </article>
+
+      <article class="stay">
+        <div class="ph">
+          <img src="./assets/commodore.jpg" alt="코모도호텔 경주 외관 대표 이미지" width="1024" height="569" loading="lazy" />
+          <span class="cap">대표 이미지(호텔 외관)</span>
+        </div>
+        <div class="bd">
+          <div class="nm">코모도호텔 경주 <span class="r">★ 8.0 / 577</span></div>
+          <div class="loc">보문관광단지 4성 · 보문호 산책로 도보권</div>
+          <div class="price"><b>518,000원</b><span>/ 2박 · 조식 별도</span></div>
+          <div class="chips2">
+            <span class="c g">4/8까지 무료취소</span>
+            <span class="c">호수 전망</span>
+            <span class="c">4인 콰드러플룸</span>
+          </div>
+          <ul class="fx">
+            <li>수페리어 트윈룸 30㎡ 호수 전망 · 조식 포함 상품은 2박 598,000원</li>
+            <li>조식 단품 1인 33,000원</li>
+            <li>4인 콰드러플룸(싱글 침대 4개) <b>2박 558,000원</b></li>
+            <li class="warn">야외 수영장 2개 2026-08-24~2027-06-17 운영 중단 → 4월 이용 불가</li>
+          </ul>
+          <a class="go" href="https://www.booking.com/hotel/kr/commodore-gyeongju.ko.html" target="_blank" rel="noopener noreferrer">Booking.com에서 보기</a>
+        </div>
+      </article>
+
+    </div>
+    <p class="note">2027-04-09~11, 성인 2명 1실 조건으로 2026-11-30에 조회한 세금·수수료 포함 총액입니다. 잔여 객실과 요금은 예약 시점에 따라 달라지며, 무료 취소 기한(4/2 또는 4/8) 안이면 지금 잡아 두고 나중에 바꿀 수 있습니다.</p>
+  </section>
+
+  <!-- ============ 주차·지도 ============ -->
+  <section id="map">
+    <div class="sec-head">
+      <h2>🅿️ 주차 팁 &amp; 지도</h2>
+      <span class="hint">경주 시내</span>
+    </div>
+    <div class="card">
+      <div class="grid2">
+        <div class="mini">
+          <div class="t">황리단길 공영주차장</div>
+          <div class="d">경주시 사정동 175-2 · <b>894면</b> · 09:00~20:00<br />황리단길·대릉원·첨성대까지 걸어서 이동하기 좋습니다.</div>
+        </div>
+        <div class="mini">
+          <div class="t">봉황대공영주차장</div>
+          <div class="d">경주시 태종로 777 · 95면 · <b>30분 500원</b><br />황리단길 동쪽 끝, 숙소가 봉황맨션이면 가깝습니다.</div>
+        </div>
+        <div class="mini">
+          <div class="t">불국사·석굴암</div>
+          <div class="d">각 <b>주차 2,000원</b> · 불국사에서 석굴암까지는 산길로 이어집니다(버스 기준 16~17분). 주말 오전에는 주차장이 일찍 차는 편입니다.</div>
+        </div>
+        <div class="mini">
+          <div class="t">숙소 주차</div>
+          <div class="d">봉황맨션·아하 스테이는 주차 가능(객실 수 적음). 체크인 전 도착하면 짐을 먼저 맡기고 공영주차장에 세우는 편이 안전합니다.</div>
+        </div>
+      </div>
+
+      <div style="margin-top:16px">
+        <div class="tbl-narrow">지도로 열기</div>
+        <div class="maps">
+          <a class="primary" href="https://www.google.com/maps/dir/?api=1&amp;origin=35.84168,129.2122&amp;destination=35.8348173,129.2265645&amp;waypoints=35.8381282,129.2108206%7C35.8347306,129.2190014%7C35.8298626,129.2150361&amp;travelmode=walking" target="_blank" rel="noopener noreferrer">1일차 도보 동선</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B6%88%EA%B5%AD%EC%82%AC+%EA%B2%BD%EC%A3%BC" target="_blank" rel="noopener noreferrer">불국사</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%84%9D%EA%B5%B4%EC%95%94" target="_blank" rel="noopener noreferrer">석굴암</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=%ED%99%A9%EB%A6%AC%EB%8B%A8%EA%B8%B8+%EA%B2%BD%EC%A3%BC" target="_blank" rel="noopener noreferrer">황리단길</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%8F%99%EA%B6%81%EA%B3%BC+%EC%9B%94%EC%A7%80" target="_blank" rel="noopener noreferrer">동궁과 월지</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=%EC%96%91%EB%8F%99%EB%A7%88%EC%9D%84" target="_blank" rel="noopener noreferrer">양동마을</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B3%B4%EB%AC%B8%EA%B4%80%EA%B4%91%EB%8B%A8%EC%A7%80" target="_blank" rel="noopener noreferrer">보문단지</a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=%EA%B5%AD%EB%A6%BD%EA%B2%BD%EC%A3%BC%EB%B0%95%EB%AC%BC%EA%B4%80" target="_blank" rel="noopener noreferrer">국립경주박물관</a>
+        </div>
+        <p class="note">1일차 도보 동선은 숙소(황리단길) → 대릉원 → 첨성대 → 교촌마을 → 동궁과 월지 순서입니다. 나머지는 경주 안의 장소 검색 링크라 현재 위치에서 출발하는 길찾기로 바로 이어집니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ 팁 ============ -->
+  <section id="tips">
+    <div class="sec-head">
+      <h2>🌸 벚꽃 시기 &amp; 유의점</h2>
+      <span class="hint">2027년 4월 기준</span>
+    </div>
+    <div class="card">
+      <div class="bloom">
+        <div class="row"><span class="p">4/1~7</span><span class="w">왕벚꽃 절정 (대릉원·보문호 벚꽃길)</span></div>
+        <div class="row now"><span class="p">4/9~11</span><span class="w">이 일정 · 절정 직후(꽃잎 날림) ~ 겹벚꽃 초입</span></div>
+        <div class="row"><span class="p">4월 중순</span><span class="w">불국사 겹벚꽃 절정 (왕벚꽃이 진 뒤를 채움)</span></div>
+        <div class="row"><span class="p">5월 초</span><span class="w">겹벚꽃 지고 신록·유채 (어린이날 연휴는 가장 비쌈)</span></div>
+      </div>
+      <p class="note">4/9~11은 두 꽃 사이입니다. 꽃잎이 날리는 대릉원·보문호 풍경과 한적함을 함께 가져가기 좋은 시기이고, 겹벚꽃은 며칠 뒤 피기 시작합니다.</p>
+
+      <div class="tipbox" style="margin-top:14px">
+        <div class="it"><b>운영시간·요금</b>불국사·석굴암 09:00~18:00 무료(주차 2,000원) · 대릉원 공원 무료·천마총 3,000원(09:00~22:00) · 동궁과 월지 3,000원(22:00까지, 매표 마감 21:30) · 첨성대 무료 · 양동마을 4,000원 · 무열왕릉 2,000원 · 국립경주박물관 무료(10:00~18:00, 입장 마감 17:30)</div>
+        <div class="it"><b>비 오는 날</b>국립경주박물관(성덕대왕신종·금관) → 황룡사역사문화관(3,000원) → 황리단길 카페·소품점. 불국사·석굴암은 비가 와도 관람할 수 있지만 산길 운전은 천천히.</div>
+        <div class="it"><b>예약 전에 확인할 것</b>숙소는 4/2(코모도 4/8)까지 무료 취소라 먼저 잡아 두는 편이 안전하고, 벚꽃 주말은 시내 숙소가 일찍 마감됩니다. 2027년 4월 실제 개화 상태, 불국사 야간개장 여부, 그날의 잔여 객실과 요금은 아직 <span class="bdg unk">미확인</span>입니다.</div>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <footer>
+    <div><b>기준</b> · 2026-11-30 조회. 숙소는 Booking.com 실제 조회값(세금 포함 2박)이고, 유류·통행·식비는 추정치입니다. 예약·결제는 하지 않았습니다.</div>
+    <div style="margin-top:6px"><b>개인정보</b> · 공개 페이지라 출발지는 권역으로만 표기했고, 연락처·계정·상세 주소는 넣지 않았습니다.</div>
+    <div class="fl">
+      <a href="../#library">‹ 만든 자료함으로</a>
+      <a href="https://www.booking.com/hotel/kr/gyeongjubonghwangmaensyeonbongwhangmansion.ko.html" target="_blank" rel="noopener noreferrer">봉황맨션 예약 페이지</a>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
