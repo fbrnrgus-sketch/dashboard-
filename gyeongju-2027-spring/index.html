@@ -109,6 +109,13 @@
   .tbl .it{font-weight:700;letter-spacing:-.15px}
   .tbl .sub2{display:block;font-size:11px;color:var(--ink-faint);font-weight:500;margin-top:2px;letter-spacing:-.1px}
   .tbl2 th,.tbl2 td{padding:9px 8px}
+  .tbl2 tbody td:first-child{white-space:nowrap}
+  @media (min-width:601px){
+    .tbl.stack th:nth-child(1){width:30%}
+    .tbl.stack th:nth-child(2){width:15%}
+    .tbl.stack th:nth-child(3){width:19%}
+    .tbl.stack th:nth-child(4){width:36%}
+  }
   @media (max-width:600px){
     .tbl2 thead th{font-size:10.5px;padding:7px 7px}
     .tbl2 tbody td{padding:8px 7px}
@@ -221,6 +228,7 @@
     .jump{padding:16px 20px 2px}
     .grid2{grid-template-columns:1fr 1fr}
     footer{margin:30px 20px 0}
+    .stay .ph img{aspect-ratio:auto;height:230px}
   }
   @media (min-width:700px){
     .stays{gap:14px}
