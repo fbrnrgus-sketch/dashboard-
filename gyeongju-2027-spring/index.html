@@ -38,6 +38,8 @@
     font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","맑은 고딕",system-ui,sans-serif;
     -webkit-font-smoothing:antialiased;
     line-height:1.55;
+    word-break:keep-all;
+    overflow-wrap:anywhere;
     padding-bottom:28px;
   }
   a{color:var(--brand);text-decoration:none}
@@ -106,24 +108,26 @@
   .tbl tr.sum td{background:#f4f7fe;font-weight:800;color:var(--ink)}
   .tbl .it{font-weight:700;letter-spacing:-.15px}
   .tbl .sub2{display:block;font-size:11px;color:var(--ink-faint);font-weight:500;margin-top:2px;letter-spacing:-.1px}
-  .tbl-narrow{display:none}
+  .tbl2 th,.tbl2 td{padding:9px 8px}
+  @media (max-width:600px){
+    .tbl2 thead th{font-size:10.5px;padding:7px 7px}
+    .tbl2 tbody td{padding:8px 7px}
+    .tbl2 tbody td:first-child{width:58px}
+    .tbl2 .sub2{font-size:10px}
+  }
 
   @media (max-width:600px){
-    .tbl{border-collapse:separate;border-spacing:0}
-    .tbl thead{display:none}
-    .tbl tbody tr{display:block;background:#fbfcfe;border:1px solid var(--line);border-radius:12px;margin-bottom:9px;overflow:hidden}
-    .tbl tbody tr:first-child{border-top:1px solid var(--line)}
-    .tbl tbody td{display:flex;gap:10px;align-items:flex-start;border-bottom:1px solid #eef1f7;padding:8px 11px;font-size:12.5px;text-align:left;white-space:normal}
-    .tbl tbody td:last-child{border-bottom:0}
-    .tbl tbody td::before{
-      content:attr(data-l);flex:0 0 62px;font-size:11px;font-weight:800;color:var(--ink-faint);line-height:1.7;
+    .tbl.stack{border-collapse:separate;border-spacing:0}
+    .tbl.stack thead{display:none}
+    .tbl.stack tbody tr{display:block;background:#fbfcfe;border:1px solid var(--line);border-radius:12px;margin-bottom:9px;overflow:hidden}
+    .tbl.stack tbody tr:first-child{border-top:1px solid var(--line)}
+    .tbl.stack tbody td{display:block;position:relative;border-bottom:1px solid #eef1f7;padding:8px 11px 8px 76px;font-size:12.5px;text-align:left;white-space:normal;line-height:1.6}
+    .tbl.stack tbody td:last-child{border-bottom:0}
+    .tbl.stack tbody td::before{
+      content:attr(data-l);position:absolute;left:11px;top:9px;width:58px;font-size:11px;font-weight:800;color:var(--ink-faint);line-height:1.6;
     }
-    .tbl tbody td.num{text-align:left;justify-content:flex-start}
-    .tbl tbody td.num::before{flex-basis:62px}
-    .tbl tbody td .it{display:inline}
-    .tbl tr.sum td{background:#eaf0fd}
-    .tbl .hide-sm{display:none}
-    .tbl-narrow{display:block;font-size:11px;font-weight:800;color:var(--ink-faint);margin:0 0 6px 2px}
+    .tbl.stack tbody td.num{text-align:left}
+    .tbl.stack tr.sum td{background:#eaf0fd}
   }
 
   /* ---------- day cards ---------- */
@@ -260,8 +264,7 @@
     </div>
     <div class="card">
       <p class="lead">서울 서남권에서 차로 편도 약 340km·4시간 30분 남짓. 첫날은 시내 도보 코스, 둘째 날은 불국사·석굴암과 보문호, 마지막 날은 양동마을을 보고 돌아오는 동선입니다.</p>
-      <p class="tbl-narrow">아래로 넘겨 보세요</p>
-      <table class="tbl">
+      <table class="tbl tbl2">
         <thead><tr><th>구분</th><th>핵심 일정</th></tr></thead>
         <tbody>
           <tr>
@@ -387,8 +390,7 @@
     </div>
     <div class="card">
       <p class="lead">숙소는 봉황맨션(2박·조식 포함) 기준입니다. <span class="bdg ok">확정</span>은 실제 조회값이나 공식 요금표, <span class="bdg est">추정</span>은 요금 체계·시세로 계산한 값입니다.</p>
-      <p class="tbl-narrow">아래로 넘겨 보세요</p>
-      <table class="tbl">
+      <table class="tbl stack">
         <thead>
           <tr>
             <th>항목</th>
@@ -576,7 +578,6 @@
       </div>
 
       <div style="margin-top:16px">
-        <div class="tbl-narrow">지도로 열기</div>
         <div class="maps">
           <a class="primary" href="https://www.google.com/maps/dir/?api=1&amp;origin=35.84168,129.2122&amp;destination=35.8348173,129.2265645&amp;waypoints=35.8381282,129.2108206%7C35.8347306,129.2190014%7C35.8298626,129.2150361&amp;travelmode=walking" target="_blank" rel="noopener noreferrer">1일차 도보 동선</a>
           <a href="https://www.google.com/maps/search/?api=1&amp;query=%EB%B6%88%EA%B5%AD%EC%82%AC+%EA%B2%BD%EC%A3%BC" target="_blank" rel="noopener noreferrer">불국사</a>
