@@ -14,9 +14,12 @@
 </head>
 <body>
 <div class="bar">390px 모바일 미리보기 (확인용 · 배포 후 삭제)</div>
-<iframe id="f" src="./gyeongju-2027-spring/" height="844"></iframe>
+<iframe id="f" height="844"></iframe>
 <script>
   var f = document.getElementById('f');
+  var v = location.search.replace(/^\?/, '');
+  f.src = './gyeongju-2027-spring/' + (v ? '?' + v : '');
+  if (v) { var b = document.querySelector('.bar'); if (b) b.textContent = '390px 모바일 미리보기 · ' + v; }
   function grow(){
     try{
       var d = f.contentDocument;
