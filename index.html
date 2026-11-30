@@ -213,6 +213,39 @@
     .grid{grid-template-columns:1fr 1fr}
   }
 
+  /* 한 마디 영어 */
+  .eng{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:15px}
+  .eng-today{background:linear-gradient(150deg,#22365f 0%,#2f4f8f 62%,#3a68c4 100%);color:#fff;border-radius:14px;padding:14px 14px 13px;box-shadow:0 8px 20px rgba(27,42,74,.16)}
+  .eng-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .eng-kick{font-size:11px;font-weight:700;color:#b9c9ee;letter-spacing:.06em}
+  .eng-date{margin-top:4px;font-size:11.5px;font-weight:700;color:#c9d6f2;letter-spacing:.01em}
+  .eng-nav{display:flex;gap:5px;margin-left:auto}
+  .eng-btn{appearance:none;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.12);color:#fff;font:inherit;font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:999px;cursor:pointer;white-space:nowrap;line-height:1.25;transition:background .15s,transform .15s}
+  .eng-btn:hover{background:rgba(255,255,255,.22)}
+  .eng-btn:active{transform:scale(.97)}
+  .eng-en{margin-top:11px;font-size:19px;line-height:1.45;font-weight:700;letter-spacing:-.2px;word-break:break-word;overflow-wrap:anywhere}
+  .eng-pron{margin-left:5px;font-size:11.5px;font-weight:600;color:#b9c9ee;letter-spacing:0;white-space:nowrap}
+  .eng-kr{margin-top:7px;font-size:13px;color:#d7e2f8;line-height:1.65;letter-spacing:-.1px}
+  .eng-tip{margin-top:10px;padding-top:9px;border-top:1px solid rgba(255,255,255,.16);font-size:11.5px;color:#b9c9ee;line-height:1.6}
+  .eng-pos{margin-top:8px;font-size:10.5px;color:#93a9d6;font-weight:700;letter-spacing:.04em}
+
+  .eng-h3{font-size:12.5px;margin:18px 0 7px;color:var(--ink-soft);letter-spacing:-.1px;display:flex;align-items:center;gap:8px;font-weight:700}
+  .eng-h3::after{content:"";flex:1 1 auto;height:1px;background:var(--line)}
+  .eng-lead{margin:0 0 10px;font-size:12px;color:var(--ink-faint);line-height:1.6}
+  .eng-list{list-style:none;counter-reset:e;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
+  .eng-list li{counter-increment:e;position:relative;padding-left:27px}
+  .eng-list li::before{content:counter(e);position:absolute;left:0;top:2px;width:19px;height:19px;border-radius:50%;background:var(--brand-soft);color:var(--brand);font-size:10.5px;font-weight:700;display:grid;place-items:center;font-variant-numeric:tabular-nums}
+  .eng-list .en{display:block;font-size:14px;font-weight:600;letter-spacing:-.1px;color:var(--ink);line-height:1.55;word-break:break-word;overflow-wrap:anywhere}
+  .eng-list .kr{display:block;margin-top:2px;font-size:12px;color:var(--ink-faint);line-height:1.55}
+  .eng-para{margin:0;font-size:13px;line-height:1.85;color:var(--ink);letter-spacing:-.1px}
+  .eng-one{margin-top:2px;background:var(--brand-soft);border-radius:12px;padding:12px 13px}
+  .eng-one .en{display:block;font-size:14px;font-weight:700;color:#1d3f92;line-height:1.55;word-break:break-word;overflow-wrap:anywhere}
+  .eng-one .kr{display:block;margin-top:3px;font-size:12px;color:#5b7cc9;line-height:1.55}
+  @media (min-width:520px){
+    .eng-en{font-size:21px}
+    .eng-list .en{font-size:14.5px}
+  }
+
   footer{margin:26px 16px 0;padding-top:14px;border-top:1px solid var(--line);font-size:11.5px;color:var(--ink-faint);line-height:1.6}
   footer b{color:var(--ink-soft)}
   .empty{background:var(--card);border-radius:14px;padding:18px;text-align:center;color:var(--ink-faint);font-size:13px;box-shadow:var(--shadow)}
@@ -274,6 +307,52 @@
       <span class="count" id="autoCount">-</span>
     </div>
     <div class="list" id="autos"></div>
+  </section>
+
+  <section id="englishSec" aria-label="한 마디 영어 — 직업 소개 연습">
+    <div class="sec-head">
+      <h2>🗣️ 한 마디 영어</h2>
+      <span class="count" id="engCount">-</span>
+    </div>
+    <div class="eng">
+      <div class="eng-today" id="engToday">
+        <div class="eng-top">
+          <span class="eng-kick">오늘의 회화 한 문장</span>
+          <span class="eng-nav">
+            <button type="button" class="eng-btn" id="engPrev" aria-label="이전 날 문구 보기">‹ 이전</button>
+            <button type="button" class="eng-btn" id="engReset" aria-label="오늘 문구로 돌아가기" hidden>오늘</button>
+            <button type="button" class="eng-btn" id="engNext" aria-label="다음 날 문구 보기">다음 ›</button>
+          </span>
+        </div>
+        <div class="eng-date" id="engDate">-</div>
+        <div class="eng-en" id="engEn">-</div>
+        <div class="eng-kr" id="engKr"></div>
+        <div class="eng-tip" id="engTip"></div>
+        <div class="eng-pos" id="engPos"></div>
+      </div>
+
+      <h3 class="eng-h3">직업 소개 연습</h3>
+      <p class="eng-lead">소리 내어 읽어 보세요. 영어 문장을 먼저 읽고, 괄호의 뜻으로 확인합니다.</p>
+      <ol class="eng-list">
+        <li><span class="en">I work for a rental company.</span><span class="kr">(저는 렌탈 회사에서 일해요.)</span></li>
+        <li><span class="en">We rent and install laptops for schools.</span><span class="kr">(우리는 학교에 노트북을 대여하고 설치해요.)</span></li>
+        <li><span class="en">I'm a manager, so I visit schools myself.</span><span class="kr">(저는 부장이라 학교를 직접 방문해요.)</span></li>
+        <li><span class="en">My job is to install the equipment, support the class, and collect it later.</span><span class="kr">(제 일은 장비 설치, 수업 지원, 나중에 회수예요.)</span></li>
+        <li><span class="en">Today I'm driving to Daejeon to check a school.</span><span class="kr">(오늘은 학교 확인하러 대전에 가는 중이에요.)</span></li>
+        <li><span class="en">I drive a lot — sometimes three or four hours a day.</span><span class="kr">(운전을 많이 해요, 하루 세네 시간씩요.)</span></li>
+        <li><span class="en">This week I have deliveries in Hanam and Suncheon.</span><span class="kr">(이번 주는 하남과 순천에 납품이 있어요.)</span></li>
+        <li><span class="en">I'm learning English for work conversations.</span><span class="kr">(일하면서 쓸 영어를 배우고 있어요.)</span></li>
+      </ol>
+
+      <h3 class="eng-h3">이어 말하기 — 자기소개 3문장</h3>
+      <p class="eng-para">I work for a rental company. We rent laptops to schools. I visit schools, install the equipment, and collect it later.</p>
+
+      <h3 class="eng-h3">오늘 바로 쓸 한 문장</h3>
+      <div class="eng-one">
+        <span class="en">Hi, I'm here to install the laptops for today's class.</span>
+        <span class="kr">(안녕하세요, 오늘 수업용 노트북 설치하러 왔습니다.)</span>
+      </div>
+    </div>
   </section>
   </div>
 
@@ -511,6 +590,72 @@ function renderStatics(){
   document.title = "일일 실행 대시보드 · " + gen;
 }
 
+/* ---- 한 마디 영어 (날짜에 따라 하루 한 문장) ---- */
+let engOffset = 0;
+const KST_MS = 9 * 60 * 60 * 1000;
+
+function kstDayNum(){ return Math.floor((Date.now() + KST_MS) / 86400000); }
+
+function engDateLabel(dayNum){
+  const d = new Date(dayNum * 86400000);
+  return `${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일 (${"일월화수목금토"[d.getUTCDay()]})`;
+}
+
+function engRelLabel(off){
+  if (!off) return "오늘";
+  if (off === -1) return "어제";
+  if (off === 1) return "내일";
+  return off < 0 ? `${-off}일 전` : `${off}일 뒤`;
+}
+
+function renderEnglish(){
+  const eng = DATA && DATA.english;
+  const list = eng && Array.isArray(eng.phrases) ? eng.phrases : [];
+  const countEl = document.getElementById("engCount");
+  if (countEl) countEl.textContent = list.length ? `전체 ${list.length}문장` : "-";
+  const enEl = document.getElementById("engEn");
+  if (!enEl) return;
+  if (!list.length){
+    enEl.textContent = "문구 데이터를 불러오지 못했습니다.";
+    ["engDate", "engKr", "engTip", "engPos"].forEach(id=>{ const el = document.getElementById(id); if (el) el.textContent = ""; });
+    ["engPrev", "engNext", "engReset"].forEach(id=>{ const el = document.getElementById(id); if (el) el.hidden = true; });
+    return;
+  }
+  const n = list.length;
+  const dayNum = kstDayNum() + engOffset;
+  const idx = ((dayNum % n) + n) % n;
+  const p = list[idx] || {};
+
+  document.getElementById("engDate").textContent = `${engDateLabel(dayNum)} · ${engRelLabel(engOffset)}`;
+  enEl.textContent = p.en || "";
+  if (p.pron){
+    const s = document.createElement("span");
+    s.className = "eng-pron";
+    s.textContent = `(${p.pron})`;
+    enEl.appendChild(s);
+  }
+  document.getElementById("engKr").textContent = p.kr || "";
+  document.getElementById("engTip").textContent = p.tip ? `TIP · ${p.tip}` : "";
+  document.getElementById("engPos").textContent = `전체 ${n}개 중 ${idx + 1}번째 · 매일 자정에 새 문장`;
+  document.getElementById("engReset").hidden = engOffset === 0;
+}
+
+function scheduleEngMidnight(){
+  const ms = 86400000 - ((Date.now() + KST_MS) % 86400000);
+  setTimeout(()=>{ engOffset = 0; renderEnglish(); scheduleEngMidnight(); }, ms + 1000);
+}
+
+function bindEnglish(){
+  const prev = document.getElementById("engPrev");
+  const next = document.getElementById("engNext");
+  const reset = document.getElementById("engReset");
+  if (!prev || !next || !reset) return;
+  prev.addEventListener("click", ()=>{ engOffset -= 1; renderEnglish(); });
+  next.addEventListener("click", ()=>{ engOffset += 1; renderEnglish(); });
+  reset.addEventListener("click", ()=>{ engOffset = 0; renderEnglish(); });
+  scheduleEngMidnight();
+}
+
 async function boot(){
   try{
     if (EMBEDDED){
@@ -526,6 +671,8 @@ async function boot(){
     renderTabs();
     selectDate(current);
     renderLibrary();
+    renderEnglish();
+    bindEnglish();
     document.querySelectorAll(".vtab").forEach(b=>{
       b.addEventListener("click", ()=> setView(b.dataset.view));
     });
