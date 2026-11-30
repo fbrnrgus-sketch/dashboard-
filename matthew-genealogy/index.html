@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="theme-color" content="#1b1410" />
 <meta name="robots" content="noindex, nofollow" />
-<meta name="description" content="마태복음 1장 1~17절의 족보를 3기 14대 구조로 풀어, 아브라함부터 예수까지 구약의 역사와 성경 본문, 성화 24점을 한 장면씩 따라가는 스토리보드." />
+<meta name="description" content="마태복음 1장 1~17절의 족보를 3기 14대 구조로 풀어, 아브라함부터 예수까지 구약의 역사와 성경 본문, 성화 24점, 고대 비문·문서로 뒷받침한 역사 배경을 한 장면씩 따라가는 스토리보드." />
 <title>마태복음 1장 · 구약의 긴 이야기 — 족보 스토리보드</title>
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%231b1410'/%3E%3Cpath d='M50 20v60M32 40h36' stroke='%23d8ab63' stroke-width='6' stroke-linecap='round'/%3E%3Ccircle cx='50' cy='78' r='5' fill='%23d8ab63'/%3E%3C/svg%3E" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -187,6 +187,10 @@ section{padding:clamp(46px,7vw,86px) 0}
 .bridge .bb{display:block;font-size:.74rem;color:var(--muted);margin-bottom:6px}
 .bridge .bt{display:block;font-size:.78rem;color:var(--ink2)}
 
+.hist-legend{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:12px 15px;border:1px dashed var(--line2);border-radius:10px;background:color-mix(in srgb,var(--paper2) 70%,transparent)}
+.hist-legend .tx{font-size:.78rem;color:var(--muted);margin-right:6px}
+.hist-legend .hlabel{align-self:center}
+
 .women{margin-top:34px}
 .women-head{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
 .women-head h3{font-family:var(--serif);font-size:1.2rem;margin:0;font-weight:600}
@@ -236,6 +240,7 @@ section{padding:clamp(46px,7vw,86px) 0}
   background:rgba(154,74,38,.86);color:#fdf2e2;border:1px solid rgba(255,255,255,.18);
 }
 .cnum{position:absolute;right:12px;bottom:10px;z-index:2;font-family:var(--serif);font-size:.78rem;color:#f0e2c8;opacity:.85;letter-spacing:.08em}
+.hbadge{position:absolute;left:12px;bottom:10px;z-index:2;font-size:.64rem;letter-spacing:.02em;padding:3px 8px;border-radius:999px;background:rgba(20,14,8,.55);color:#e9d6b2;border:1px solid rgba(216,171,99,.4);backdrop-filter:blur(6px)}
 .card-body{padding:16px 18px 18px;display:flex;flex-direction:column;gap:6px;flex:1}
 .vchip{align-self:flex-start;font-size:.7rem;letter-spacing:.04em;color:var(--accent);border:1px solid color-mix(in srgb,var(--accent) 35%,transparent);padding:2px 8px;border-radius:5px;font-weight:500}
 .card h3{font-family:var(--serif);font-size:1.16rem;font-weight:600;margin:0;line-height:1.4;word-break:keep-all}
@@ -321,6 +326,23 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
 .mrefs li{font-size:.74rem;padding:3px 9px;border:1px solid var(--line);border-radius:6px;color:var(--ink2);background:var(--paper)}
 .mbooks{font-size:.76rem;color:var(--muted);margin:12px 0 0}
 .mbooks b{color:var(--ink2);font-weight:500}
+/* history background */
+.mhist{margin:18px 0 0;border:1px solid var(--line);border-radius:12px;background:var(--paper);overflow:hidden}
+.mhist-head{display:flex;align-items:baseline;justify-content:space-between;gap:6px 12px;flex-wrap:wrap;padding:11px 14px;background:color-mix(in srgb,var(--gold) 13%,transparent);border-bottom:1px solid var(--line)}
+.mhist-head h3{font-family:var(--serif);font-size:.92rem;margin:0;font-weight:600;letter-spacing:.01em}
+.mhist-head .when{font-size:.72rem;color:var(--ink2);line-height:1.55;word-break:keep-all}
+.mrow{display:grid;grid-template-columns:86px minmax(0,1fr);gap:10px;padding:11px 14px;border-bottom:1px solid color-mix(in srgb,var(--line) 60%,transparent)}
+.mrow:last-of-type{border-bottom:0}
+.hlabel{font-size:.66rem;letter-spacing:.01em;line-height:1.5;padding:3px 6px;border-radius:5px;text-align:center;color:var(--ink);background:transparent;border:1px solid var(--line2);align-self:start;word-break:keep-all}
+.hlabel.bible{background:color-mix(in srgb,var(--gold) 20%,transparent);border-color:color-mix(in srgb,var(--gold) 45%,transparent)}
+.hlabel.ext{background:color-mix(in srgb,var(--p3) 16%,transparent);border-color:color-mix(in srgb,var(--p3) 40%,transparent)}
+.hlabel.note{border-style:dashed;color:var(--muted)}
+.mrow p{margin:0;font-size:.85rem;line-height:1.82;color:var(--ink2)}
+.mrow p b{color:var(--ink);font-weight:600}
+.hlinks{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:10px 14px 12px;border-top:1px dashed var(--line);background:color-mix(in srgb,var(--paper2) 60%,transparent)}
+.hlinks li a{display:inline-flex;align-items:center;gap:4px;font-size:.72rem;padding:3px 9px;border:1px solid var(--line2);border-radius:6px;color:var(--ink2)}
+.hlinks li a:hover{color:var(--ink);border-color:var(--gold);text-decoration:none}
+.hlinks li a::after{content:"↗";font-size:.9em;opacity:.55}
 .mnav{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-top:22px;padding-top:16px;border-top:1px solid var(--line);position:sticky;bottom:-22px;background:var(--paper2)}
 .mnav button{
   display:inline-flex;align-items:center;gap:6px;font-size:.8rem;padding:8px 13px;border-radius:999px;
@@ -370,6 +392,8 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
   .pgroup-head{flex-wrap:wrap;gap:8px}
   .pgroup-head .gr{margin-left:0;width:100%;text-align:left}
   .modal-media{height:30vh;height:clamp(140px,26dvh,210px)}
+  .mrow{grid-template-columns:1fr;gap:5px}
+  .hlabel{justify-self:start}
   .mnav{position:static;bottom:auto}
   .foot-grid{grid-template-columns:1fr}
 }
@@ -393,7 +417,7 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
     <div class="hero-body">
       <p class="eyebrow">마태복음 1장 1~17절 · 족보 스토리보드</p>
       <h1>마태복음 1장,<br><em>구약의 긴 이야기</em>가<br>한 줄로</h1>
-      <p class="lede">아브라함에서 예수까지. 42대의 족보 뒤에는 부르심과 노예 생활, 왕국과 분열, 예언과 포로, 그리고 400년의 침묵이 겹쳐 있습니다. 24개의 장면과 성화로 그 역사를 한 장면씩 따라갑니다.</p>
+      <p class="lede">아브라함에서 예수까지. 42대의 족보 뒤에는 부르심과 노예 생활, 왕국과 분열, 예언과 포로, 그리고 400년의 침묵이 겹쳐 있습니다. 24개의 장면과 성화로 그 역사를 한 장면씩 따라가고, 각 장면에는 고대 비문·문서·발굴 기록으로 뒷밑침한 「역사 배경」을 함께 붙였습니다.</p>
       <ul class="stats">
         <li><b>3기</b> 14대씩</li>
         <li><b>24</b> 스토리 장면</li>
@@ -458,6 +482,12 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
         </div>
       </div>
 
+      <div class="hist-legend">
+        <span class="hlabel bible">성경</span><span class="tx">성경 본문이 전하는 내용</span>
+        <span class="hlabel ext">성경 밖<br>사료·고고학</span><span class="tx">고대 문서·비문·발굴 자료</span>
+        <span class="hlabel note">유의</span><span class="tx">연대나 해석이 갈리는 부분</span>
+      </div>
+
       <div class="bridge" id="bridge" role="group" aria-label="구약의 흐름"></div>
 
       <div class="women">
@@ -476,7 +506,7 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
         <div class="sec-head" style="margin:0">
           <p class="kicker">스토리보드 · 24장면</p>
           <h2>한 사람, 한 장면, 한 시대</h2>
-          <p>카드를 누르면 큰 그림과 함께 그 세대에 구약에서 일어난 일, 관련 성경 본문, 핵심 구절을 볼 수 있습니다. 이전·다음 세대로 이어서 읽어 보세요.</p>
+          <p>카드를 누르면 큰 그림과 함께 그 세대에 구약에서 일어난 일, 관련 성경 본문, 핵심 구절을 볼 수 있습니다. 그 아래에 <b>「역사 배경」</b>이 이어지며, 성경 기록과 성경 밖 사료·고고학을 라벨로 나누고 해석이 갈리는 부분은 그렇게 밝혔습니다. 이전·다음 세대로 이어서 읽어 보세요.</p>
         </div>
         <p class="count-line"><b id="visibleCount">24</b>개 장면 표시 중</p>
       </div>
@@ -505,6 +535,7 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
     <div>
       <div class="foot-brand">마태복음 1장 · 구약 스토리보드</div>
       <p>성경 본문은 개역개정을 따랐습니다. 구약 역사의 연대는 학계의 통용 연대를 따르며, 일부는 추정입니다.</p>
+      <p>「역사 배경」의 성경 밖 사료·고고학은 박물관 소장품과 백과·공공 자료를 참고해 적었습니다. 학계에서 확정되지 않은 부분은 ‘추정’, ‘견해가 갈림’으로 표시했습니다.</p>
       <p>삽화는 Wikimedia Commons에서 내려받은 퍼블릭 도메인 작품을 웹용으로 변환해 넣었습니다. 각 작품의 원본과 작가 정보는 장면 상세에서 확인할 수 있습니다.</p>
     </div>
     <div>
@@ -534,6 +565,7 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
       <p class="mera" id="mEra"></p>
       <div class="mstory" id="mStory"></div>
       <blockquote class="key"><p id="mKeyText"></p><cite id="mKeyRef"></cite></blockquote>
+      <div class="mhist" id="mHist" aria-label="역사 배경"></div>
       <div class="mrefs">
         <h3>구약의 자리 · 관련 본문</h3>
         <ul id="mOt"></ul>
@@ -551,6 +583,7 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
 <button class="totop" id="toTop" aria-label="맨 위로"><svg viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></svg></button>
 
 <script src="data.js"></script>
+<script src="data-hist.js"></script>
 <script>
 (function(){
   var $ = function(s, r){ return (r||document).querySelector(s); };
@@ -656,6 +689,24 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
 
   function esc(t){ return String(t).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;'); }
 
+  /* history background data (data-hist.js) */
+  function histOf(id){
+    return (typeof HIST !== 'undefined' && id && HIST[id]) ? HIST[id] : null;
+  }
+  var HLAB = { '성경':'bible', '성경 밖 사료·고고학':'ext', '유의':'note' };
+  var HTXT = { '성경':'성경', '성경 밖 사료·고고학':'성경 밖<br>사료·고고학', '유의':'유의' };
+  function histHTML(h){
+    return '<div class="mhist-head"><h3>역사 배경</h3><span class="when">' + esc(h.when) + '</span></div>' +
+      h.rows.map(function(r){
+        return '<div class="mrow"><span class="hlabel ' + (HLAB[r.k] || '') + '">' + (HTXT[r.k] || esc(r.k)) + '</span><p>' + r.t + '</p></div>';
+      }).join('') +
+      (h.links && h.links.length
+        ? '<ul class="hlinks">' + h.links.map(function(l){
+            return '<li><a href="' + l.u + '" target="_blank" rel="noopener">' + esc(l.n) + '</a></li>';
+          }).join('') + '</ul>'
+        : '');
+  }
+
   function makeCard(s){
     var a = document.createElement('article');
     a.className = 'card';
@@ -670,6 +721,7 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
       '<div class="card-img">' +
         '<img src="' + s.image + '" alt="' + esc(s.art.title) + ' — ' + esc(s.art.artist) + '" loading="lazy" style="object-position:' + s.focus + '">' +
         '<span class="gen">' + s.genLabel + '</span>' +
+        (histOf(s.id) ? '<span class="hbadge">역사 배경</span>' : '') +
         (s.women ? '<span class="wbadge">족보 속 여인</span>' : '') +
         '<span class="cnum">' + String(s.no).padStart(2,'0') + ' / 24</span>' +
       '</div>' +
@@ -700,6 +752,8 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
         : state.filter === 'women' ? !!s.women
         : String(s.period) === state.filter;
       var hay = (s.title + s.subtitle + s.summary + s.era + s.genLabel + s.books.join('') + s.ot.join('') + s.story.join('') + s.key.text).toLowerCase().replace(/\s+/g,'');
+      var hh = histOf(s.id);
+      if (hh) hay += (hh.when + hh.rows.map(function(r){ return r.k + r.t.replace(/<[^>]*>/g,''); }).join('') + (hh.links || []).map(function(l){ return l.n; }).join('')).toLowerCase().replace(/\s+/g,'');
       var okQ = !q || hay.indexOf(q) > -1;
       var show = okPeriod && okQ;
       card.style.display = show ? '' : 'none';
@@ -787,6 +841,9 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
     $('#mKeyRef').textContent = s.key.ref;
     $('#mOt').innerHTML = s.ot.map(function(r){ return '<li>' + esc(r) + '</li>'; }).join('');
     $('#mBooks').textContent = s.books.join(' · ');
+    var hh = histOf(s.id);
+    $('#mHist').innerHTML = hh ? histHTML(hh) : '';
+    $('#mHist').style.display = hh ? '' : 'none';
     $('#mPos').textContent = (current + 1) + ' / ' + SCENES.length;
     $('#mPrev').disabled = current === 0;
     $('#mNext').disabled = current === SCENES.length - 1;
