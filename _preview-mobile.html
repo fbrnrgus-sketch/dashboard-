@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex, nofollow" />
+<title>미리보기 확인용 (390px)</title>
+<style>
+  html,body{margin:0;background:#cfd6e2;font-family:-apple-system,sans-serif}
+  .bar{position:fixed;top:0;left:0;right:0;height:28px;background:#1b2a4a;color:#fff;font-size:12px;
+    display:flex;align-items:center;justify-content:center;gap:8px;z-index:9}
+  #f{display:block;width:390px;border:0;margin:28px auto 0;background:#fff;box-shadow:0 0 0 1px #9aa6b8}
+</style>
+</head>
+<body>
+<div class="bar">390px 모바일 미리보기 (확인용 · 배포 후 삭제)</div>
+<iframe id="f" src="./gyeongju-2027-spring/" height="844"></iframe>
+<script>
+  var f = document.getElementById('f');
+  function grow(){
+    try{
+      var d = f.contentDocument;
+      var h = Math.max(d.documentElement.scrollHeight, d.body.scrollHeight);
+      if (h > 600) f.style.height = (h + 20) + 'px';
+    }catch(e){}
+  }
+  f.addEventListener('load', function(){ grow(); setTimeout(grow, 800); setTimeout(grow, 2000); });
+  window.addEventListener('resize', grow);
+  setTimeout(grow, 4000);
+</script>
+</body>
+</html>
