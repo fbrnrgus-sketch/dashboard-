@@ -187,9 +187,9 @@ section{padding:clamp(46px,7vw,86px) 0}
 .bridge .bb{display:block;font-size:.74rem;color:var(--muted);margin-bottom:6px}
 .bridge .bt{display:block;font-size:.78rem;color:var(--ink2)}
 
-.hist-legend{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;padding:12px 15px;border:1px dashed var(--line2);border-radius:10px;background:color-mix(in srgb,var(--paper2) 70%,transparent)}
-.hist-legend .tx{font-size:.78rem;color:var(--muted);margin-right:6px}
-.hist-legend .hlabel{align-self:center}
+.hist-legend{margin-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 24px;padding:12px 15px;border:1px dashed var(--line2);border-radius:10px;background:color-mix(in srgb,var(--paper2) 70%,transparent)}
+.hist-legend .lg{display:inline-flex;align-items:center;gap:8px;min-width:0}
+.hist-legend .tx{font-size:.78rem;color:var(--muted)}
 
 .women{margin-top:34px}
 .women-head{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}
@@ -394,6 +394,10 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
   .modal-media{height:30vh;height:clamp(140px,26dvh,210px)}
   .mrow{grid-template-columns:1fr;gap:5px}
   .hlabel{justify-self:start}
+  .hist-legend{flex-direction:column;align-items:flex-start;gap:10px}
+  .hist-legend .lg{gap:8px;align-items:flex-start}
+  .hist-legend .lg .hlabel{flex:none}
+  .hist-legend .tx{padding-top:2px}
   .mnav{position:static;bottom:auto}
   .foot-grid{grid-template-columns:1fr}
 }
@@ -483,9 +487,9 @@ blockquote.key cite{font-style:normal;font-size:.74rem;color:var(--accent);lette
       </div>
 
       <div class="hist-legend">
-        <span class="hlabel bible">성경</span><span class="tx">성경 본문이 전하는 내용</span>
-        <span class="hlabel ext">성경 밖<br>사료·고고학</span><span class="tx">고대 문서·비문·발굴 자료</span>
-        <span class="hlabel note">유의</span><span class="tx">연대나 해석이 갈리는 부분</span>
+        <span class="lg"><span class="hlabel bible">성경</span><span class="tx">성경 본문이 전하는 내용</span></span>
+        <span class="lg"><span class="hlabel ext">성경 밖<br>사료·고고학</span><span class="tx">고대 문서·비문·발굴 자료</span></span>
+        <span class="lg"><span class="hlabel note">유의</span><span class="tx">연대나 해석이 갈리는 부분</span></span>
       </div>
 
       <div class="bridge" id="bridge" role="group" aria-label="구약의 흐름"></div>
