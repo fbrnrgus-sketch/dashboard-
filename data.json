@@ -1352,8 +1352,8 @@
  ],
  "waiting": [],
  "english": {
-  "title": "한 마디 영어 — 직업 소개 연습",
-  "note": "날짜에 따라 하루 한 문장이 자동으로 바뀝니다. 이전·다음으로 다른 날 문장도 볼 수 있습니다.",
+  "title": "한 마디 영어 — 매일 암기 5문장",
+  "note": "한국 시간 자정에 5문장 묶음이 자동으로 바뀝니다. 이전·다음으로 다른 날 묶음도 볼 수 있습니다.",
   "phrases": [
    {
     "en": "Good morning. I'm here from the rental company.",
@@ -1554,6 +1554,56 @@
     "en": "Can I come back at three instead?",
     "kr": "대신 세 시에 다시 와도 될까요?",
     "tip": "instead를 붙이면 '대신'이라는 뜻이 살아납니다."
+   },
+   {
+    "en": "Which room should I set up in?",
+    "kr": "어느 교실에 설치하면 될까요?",
+    "tip": "set up in ~ 으로 설치 장소를 묻습니다. room 대신 office를 써도 됩니다."
+   },
+   {
+    "en": "Could you check if all the cables are here?",
+    "kr": "케이블이 다 있는지 확인해 주시겠어요?",
+    "tip": "cables는 '케이블즈'. 함께 확인해 두면 회수할 때가 편합니다."
+   },
+   {
+    "en": "Let's check the list together before I leave.",
+    "kr": "제가 떠나기 전에 목록을 같이 확인해요.",
+    "tip": "Let's ~ 로 함께 하자고 부드럽게 제안합니다."
+   },
+   {
+    "en": "Is it okay if I come back tomorrow morning?",
+    "kr": "내일 오전에 다시 와도 괜찮을까요?",
+    "tip": "Is it okay if I ~ — 일정을 다시 잡을 때 가장 무난한 표현."
+   },
+   {
+    "en": "I'll text you when I'm five minutes away.",
+    "kr": "오 분 거리쯤이면 문자드릴게요.",
+    "tip": "text는 동사로 '문자하다'. 도착 전에 알리면 기다림이 줄어듭니다."
+   },
+   {
+    "en": "Sorry, the line is bad. Can you hear me?",
+    "kr": "죄송합니다, 통화가 잘 안 되네요. 제 말 들리시나요?",
+    "tip": "the line is bad — 전화 상태가 나쁠 때 쓰는 정석 표현."
+   },
+   {
+    "en": "I'm not sure. Let me check and call you back.",
+    "kr": "확실하지 않습니다. 확인하고 다시 전화드릴게요.",
+    "tip": "모를 때는 억지로 답하지 않고 call you back으로 마무리합니다."
+   },
+   {
+    "en": "It's good to see you again.",
+    "kr": "다시 뵙게 되어 반갑습니다.",
+    "tip": "두 번째 방문 인사 — 다시 만난 담당자에게 바로 씁니다."
+   },
+   {
+    "en": "You're welcome. It was no trouble at all.",
+    "kr": "천만에요. 별일 아니었습니다.",
+    "tip": "감사 인사에 대한 답. no trouble at all은 '전혀 번거롭지 않았다'."
+   },
+   {
+    "en": "Please call me if there's any problem.",
+    "kr": "문제가 있으면 언제든 전화 주세요.",
+    "tip": "마무리 인사에 붙이면 끝까지 챙기는 인상을 줍니다."
    }
   ]
  },

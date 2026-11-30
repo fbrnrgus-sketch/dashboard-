@@ -71,10 +71,18 @@
     transition:background .16s,color .16s,box-shadow .16s;
   }
   .vtab .lbl{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .vtab .ico{font-size:15px;line-height:1;flex:0 0 auto}
   .vtab .n{flex:0 0 auto;font-size:11px;font-weight:700;color:var(--ink-faint);background:#f1f4f9;border-radius:999px;padding:1px 6px}
   .vtab[aria-selected="true"]{background:var(--brand);color:#fff;box-shadow:0 4px 12px rgba(47,91,215,.24)}
   .vtab[aria-selected="true"] .n{background:rgba(255,255,255,.22);color:#fff}
   .vtab:active{transform:scale(.98)}
+  /* 좁은 화면: 3개 탭을 아이콘+이름 두 줄로 균형 있게 — 잘림·줄바꿈 없이 한 줄 탭 바 유지 */
+  @media (max-width:470px){
+    .views{gap:4px;padding:4px}
+    .vtab{flex-direction:column;gap:2px;padding:8px 3px;font-size:11.5px;letter-spacing:-.35px}
+    .vtab .n{display:none}
+    .vtab .lbl{overflow:visible;text-overflow:clip;white-space:nowrap}
+  }
 
   /* date tabs */
   .datetabs{
@@ -216,18 +224,27 @@
   /* 한 마디 영어 */
   .eng{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);padding:15px}
   .eng-today{background:linear-gradient(150deg,#22365f 0%,#2f4f8f 62%,#3a68c4 100%);color:#fff;border-radius:14px;padding:14px 14px 13px;box-shadow:0 8px 20px rgba(27,42,74,.16)}
-  .eng-top{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
-  .eng-kick{font-size:11px;font-weight:700;color:#b9c9ee;letter-spacing:.06em}
-  .eng-date{margin-top:4px;font-size:11.5px;font-weight:700;color:#c9d6f2;letter-spacing:.01em}
-  .eng-nav{display:flex;gap:5px;margin-left:auto}
-  .eng-btn{appearance:none;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.12);color:#fff;font:inherit;font-size:11.5px;font-weight:700;padding:5px 10px;border-radius:999px;cursor:pointer;white-space:nowrap;line-height:1.25;transition:background .15s,transform .15s}
+  .eng-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px;flex-wrap:wrap}
+  .eng-head{min-width:0}
+  .eng-kick{font-size:11.5px;font-weight:800;color:#c9d6f2;letter-spacing:.05em}
+  .eng-date{margin-top:3px;font-size:11.5px;font-weight:700;color:#a9bde4;letter-spacing:.01em}
+  .eng-nav{display:flex;gap:4px;margin-left:auto}
+  .eng-btn{appearance:none;border:1px solid rgba(255,255,255,.28);background:rgba(255,255,255,.12);color:#fff;font:inherit;font-size:11px;font-weight:700;padding:5px 9px;border-radius:999px;cursor:pointer;white-space:nowrap;line-height:1.25;transition:background .15s,transform .15s}
   .eng-btn:hover{background:rgba(255,255,255,.22)}
   .eng-btn:active{transform:scale(.97)}
-  .eng-en{margin-top:11px;font-size:19px;line-height:1.45;font-weight:700;letter-spacing:-.2px;word-break:break-word;overflow-wrap:anywhere}
-  .eng-pron{margin-left:5px;font-size:11.5px;font-weight:600;color:#b9c9ee;letter-spacing:0;white-space:nowrap}
-  .eng-kr{margin-top:7px;font-size:13px;color:#d7e2f8;line-height:1.65;letter-spacing:-.1px}
-  .eng-tip{margin-top:10px;padding-top:9px;border-top:1px solid rgba(255,255,255,.16);font-size:11.5px;color:#b9c9ee;line-height:1.6}
-  .eng-pos{margin-top:8px;font-size:10.5px;color:#93a9d6;font-weight:700;letter-spacing:.04em}
+  .eng-set{list-style:none;margin:8px 0 0;padding:0}
+  .eng-item{display:flex;gap:9px;padding:10px 0;border-top:1px solid rgba(255,255,255,.14)}
+  .eng-item:first-child{border-top:0;padding-top:4px}
+  .eng-item:last-child{padding-bottom:2px}
+  .eng-num{flex:0 0 19px;height:19px;margin-top:1px;border-radius:50%;background:rgba(255,255,255,.18);color:#e4ecfb;font-size:10.5px;font-weight:800;display:grid;place-items:center;font-variant-numeric:tabular-nums}
+  .eng-item .body{min-width:0;flex:1 1 auto;display:block}
+  .eng-item .en{display:block;font-size:14px;font-weight:700;line-height:1.45;letter-spacing:-.15px;color:#fff;word-break:break-word;overflow-wrap:anywhere}
+  .eng-item .pron{font-size:11px;font-weight:600;color:#b9c9ee;letter-spacing:0;margin-left:4px;white-space:nowrap}
+  .eng-item .kr{display:block;margin-top:3px;font-size:12px;color:#cfdcf5;line-height:1.55;letter-spacing:-.1px}
+  .eng-item .tip{display:block;margin-top:4px;font-size:10.5px;color:#a3b8e2;line-height:1.5;letter-spacing:-.05px}
+  .eng-item .tip b{font-size:9.5px;font-weight:800;color:#8ea8d9;letter-spacing:.06em;margin-right:4px}
+  .eng-empty{padding:14px 0 6px;font-size:12.5px;color:#cfdcf5}
+  .eng-pos{margin-top:9px;padding-top:9px;border-top:1px solid rgba(255,255,255,.16);font-size:10.5px;color:#93a9d6;font-weight:700;letter-spacing:.02em;line-height:1.5}
 
   .eng-h3{font-size:12.5px;margin:18px 0 7px;color:var(--ink-soft);letter-spacing:-.1px;display:flex;align-items:center;gap:8px;font-weight:700}
   .eng-h3::after{content:"";flex:1 1 auto;height:1px;background:var(--line)}
@@ -242,7 +259,7 @@
   .eng-one .en{display:block;font-size:14px;font-weight:700;color:#1d3f92;line-height:1.55;word-break:break-word;overflow-wrap:anywhere}
   .eng-one .kr{display:block;margin-top:3px;font-size:12px;color:#5b7cc9;line-height:1.55}
   @media (min-width:520px){
-    .eng-en{font-size:21px}
+    .eng-item .en{font-size:15px}
     .eng-list .en{font-size:14.5px}
   }
 
@@ -269,8 +286,9 @@
   </header>
 
   <nav class="views" role="tablist" aria-label="화면 선택">
-    <button class="vtab" type="button" role="tab" data-view="daily" aria-selected="true" aria-controls="viewDaily"><span class="lbl">📅 일일 실행 내역</span></button>
-    <button class="vtab" type="button" role="tab" data-view="library" aria-selected="false" aria-controls="viewLibrary"><span class="lbl">📦 만든 자료함</span><span class="n" id="libTabCount">-</span></button>
+    <button class="vtab" type="button" role="tab" data-view="daily" aria-selected="true" aria-controls="viewDaily"><span class="ico" aria-hidden="true">📅</span><span class="lbl">일일 실행 내역</span></button>
+    <button class="vtab" type="button" role="tab" data-view="library" aria-selected="false" aria-controls="viewLibrary"><span class="ico" aria-hidden="true">📦</span><span class="lbl">만든 자료함</span><span class="n" id="libTabCount">-</span></button>
+    <button class="vtab" type="button" role="tab" data-view="english" aria-selected="false" aria-controls="viewEnglish"><span class="ico" aria-hidden="true">🗣️</span><span class="lbl">한 마디 영어</span></button>
   </nav>
 
   <div id="viewDaily" role="tabpanel" aria-label="일일 실행 내역">
@@ -309,7 +327,27 @@
     <div class="list" id="autos"></div>
   </section>
 
-  <section id="englishSec" aria-label="한 마디 영어 — 직업 소개 연습">
+  </div>
+
+  <div id="viewLibrary" role="tabpanel" aria-label="만든 자료함" hidden>
+    <div class="libhead">
+      <div class="k">Made by 나이스</div>
+      <div class="t">만든 자료함</div>
+      <div class="s">지금까지 만들어 드린 지도·사이트·웹앱을 한곳에 모았습니다. 카드를 누르면 바로 열립니다.</div>
+      <div class="nums">
+        <div><b id="libTotal">0</b>전체 자료</div>
+        <div><b id="libCats">0</b>분류</div>
+        <div><b id="libLatest">-</b>최근 추가</div>
+      </div>
+    </div>
+
+    <div class="chips" id="libChips" role="group" aria-label="분류 선택"></div>
+    <div class="grid" id="libGrid"></div>
+    <div class="libnote" id="libNote"></div>
+  </div>
+
+  <div id="viewEnglish" role="tabpanel" aria-label="한 마디 영어" hidden>
+  <section id="englishSec" aria-label="한 마디 영어 — 오늘의 암기 5문장">
     <div class="sec-head">
       <h2>🗣️ 한 마디 영어</h2>
       <span class="count" id="engCount">-</span>
@@ -317,21 +355,21 @@
     <div class="eng">
       <div class="eng-today" id="engToday">
         <div class="eng-top">
-          <span class="eng-kick">오늘의 회화 한 문장</span>
+          <div class="eng-head">
+            <div class="eng-kick">오늘의 암기 5문장</div>
+            <div class="eng-date" id="engDate">-</div>
+          </div>
           <span class="eng-nav">
-            <button type="button" class="eng-btn" id="engPrev" aria-label="이전 날 문구 보기">‹ 이전</button>
-            <button type="button" class="eng-btn" id="engReset" aria-label="오늘 문구로 돌아가기" hidden>오늘</button>
-            <button type="button" class="eng-btn" id="engNext" aria-label="다음 날 문구 보기">다음 ›</button>
+            <button type="button" class="eng-btn" id="engPrev" aria-label="이전 5문장 세트 보기">‹ 이전</button>
+            <button type="button" class="eng-btn" id="engReset" aria-label="오늘 5문장으로 돌아가기" hidden>오늘</button>
+            <button type="button" class="eng-btn" id="engNext" aria-label="다음 5문장 세트 보기">다음 ›</button>
           </span>
         </div>
-        <div class="eng-date" id="engDate">-</div>
-        <div class="eng-en" id="engEn">-</div>
-        <div class="eng-kr" id="engKr"></div>
-        <div class="eng-tip" id="engTip"></div>
+        <ol class="eng-set" id="engList" aria-live="polite"></ol>
         <div class="eng-pos" id="engPos"></div>
       </div>
 
-      <h3 class="eng-h3">직업 소개 연습</h3>
+      <h3 class="eng-h3">직업 소개 연습 (8문장)</h3>
       <p class="eng-lead">소리 내어 읽어 보세요. 영어 문장을 먼저 읽고, 괄호의 뜻으로 확인합니다.</p>
       <ol class="eng-list">
         <li><span class="en">I work for a rental company.</span><span class="kr">(저는 렌탈 회사에서 일해요.)</span></li>
@@ -354,23 +392,6 @@
       </div>
     </div>
   </section>
-  </div>
-
-  <div id="viewLibrary" role="tabpanel" aria-label="만든 자료함" hidden>
-    <div class="libhead">
-      <div class="k">Made by 나이스</div>
-      <div class="t">만든 자료함</div>
-      <div class="s">지금까지 만들어 드린 지도·사이트·웹앱을 한곳에 모았습니다. 카드를 누르면 바로 열립니다.</div>
-      <div class="nums">
-        <div><b id="libTotal">0</b>전체 자료</div>
-        <div><b id="libCats">0</b>분류</div>
-        <div><b id="libLatest">-</b>최근 추가</div>
-      </div>
-    </div>
-
-    <div class="chips" id="libChips" role="group" aria-label="분류 선택"></div>
-    <div class="grid" id="libGrid"></div>
-    <div class="libnote" id="libNote"></div>
   </div>
 
   <footer>
@@ -479,17 +500,30 @@ function renderLibrary(){
   document.getElementById("libNote").textContent = DATA.library_note || "";
 }
 
+const VIEW_HASH = { daily: "", library: "#library", english: "#english" };
+
+function viewFromHash(){
+  const h = location.hash;
+  if (h === "#library") return "library";
+  if (h === "#english") return "english";
+  return "daily";
+}
+
 function setView(v, updateHash){
   view = v;
   document.getElementById("viewDaily").hidden = v !== "daily";
   document.getElementById("viewLibrary").hidden = v !== "library";
+  document.getElementById("viewEnglish").hidden = v !== "english";
   document.querySelectorAll(".vtab").forEach(b=>{
     b.setAttribute("aria-selected", b.dataset.view === v ? "true" : "false");
   });
   if (updateHash !== false){
-    try{ history.replaceState(null, "", v === "library" ? "#library" : location.pathname + location.search); }catch(e){}
+    try{
+      const h = VIEW_HASH[v] || "";
+      history.replaceState(null, "", h || location.pathname + location.search);
+    }catch(e){}
   }
-  if (v === "library") window.scrollTo(0, 0);
+  if (v !== "daily") window.scrollTo(0, 0);
 }
 
 function renderTabs(){
@@ -590,15 +624,16 @@ function renderStatics(){
   document.title = "일일 실행 대시보드 · " + gen;
 }
 
-/* ---- 한 마디 영어 (날짜에 따라 하루 한 문장) ---- */
+/* ---- 한 마디 영어 (한국 시간 기준 하루 5문장씩 자동 순환) ---- */
 let engOffset = 0;
 const KST_MS = 9 * 60 * 60 * 1000;
+const ENG_SET = 5;
 
 function kstDayNum(){ return Math.floor((Date.now() + KST_MS) / 86400000); }
 
 function engDateLabel(dayNum){
   const d = new Date(dayNum * 86400000);
-  return `${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일 (${"일월화수목금토"[d.getUTCDay()]})`;
+  return `${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일 (${'일월화수목금토'[d.getUTCDay()]})`;
 }
 
 function engRelLabel(off){
@@ -611,33 +646,40 @@ function engRelLabel(off){
 function renderEnglish(){
   const eng = DATA && DATA.english;
   const list = eng && Array.isArray(eng.phrases) ? eng.phrases : [];
+  const setCount = Math.max(1, Math.ceil(list.length / ENG_SET));
   const countEl = document.getElementById("engCount");
-  if (countEl) countEl.textContent = list.length ? `전체 ${list.length}문장` : "-";
-  const enEl = document.getElementById("engEn");
-  if (!enEl) return;
+  if (countEl) countEl.textContent = list.length ? `전체 ${list.length}문장 · ${setCount}일치` : "-";
+  const box = document.getElementById("engList");
+  if (!box) return;
+  const posEl = document.getElementById("engPos");
+  const dateEl = document.getElementById("engDate");
+  const resetBtn = document.getElementById("engReset");
   if (!list.length){
-    enEl.textContent = "문구 데이터를 불러오지 못했습니다.";
-    ["engDate", "engKr", "engTip", "engPos"].forEach(id=>{ const el = document.getElementById(id); if (el) el.textContent = ""; });
-    ["engPrev", "engNext", "engReset"].forEach(id=>{ const el = document.getElementById(id); if (el) el.hidden = true; });
+    box.innerHTML = '<li class="eng-empty">문구 데이터를 불러오지 못했습니다.</li>';
+    if (dateEl) dateEl.textContent = "";
+    if (posEl) posEl.textContent = "";
+    if (resetBtn) resetBtn.hidden = true;
     return;
   }
-  const n = list.length;
-  const dayNum = kstDayNum() + engOffset;
-  const idx = ((dayNum % n) + n) % n;
-  const p = list[idx] || {};
 
-  document.getElementById("engDate").textContent = `${engDateLabel(dayNum)} · ${engRelLabel(engOffset)}`;
-  enEl.textContent = p.en || "";
-  if (p.pron){
-    const s = document.createElement("span");
-    s.className = "eng-pron";
-    s.textContent = `(${p.pron})`;
-    enEl.appendChild(s);
-  }
-  document.getElementById("engKr").textContent = p.kr || "";
-  document.getElementById("engTip").textContent = p.tip ? `TIP · ${p.tip}` : "";
-  document.getElementById("engPos").textContent = `전체 ${n}개 중 ${idx + 1}번째 · 매일 자정에 새 문장`;
-  document.getElementById("engReset").hidden = engOffset === 0;
+  /* 날짜 일수 % 세트 수 → 하루에 5문장씩 묶여 바뀜 (자정 지나면 다음 세트) */
+  const dayNum = kstDayNum() + engOffset;
+  const setIdx = ((dayNum % setCount) + setCount) % setCount;
+  const start = setIdx * ENG_SET;
+  const items = list.slice(start, start + ENG_SET);
+
+  if (dateEl) dateEl.textContent = `${engDateLabel(dayNum)} · ${engRelLabel(engOffset)}`;
+  box.innerHTML = items.map((p, i) => `
+    <li class="eng-item">
+      <span class="eng-num">${i + 1}</span>
+      <span class="body">
+        <span class="en">${esc(p.en || "")}${p.pron ? `<span class="pron">(${esc(p.pron)})</span>` : ""}</span>
+        <span class="kr">${esc(p.kr || "")}</span>
+        ${p.tip ? `<span class="tip"><b>TIP</b>${esc(p.tip)}</span>` : ""}
+      </span>
+    </li>`).join("");
+  if (posEl) posEl.textContent = `${start + 1}–${start + items.length}번 문장 · ${setCount}일 순환 · 매일 자정에 다음 5문장`;
+  if (resetBtn) resetBtn.hidden = engOffset === 0;
 }
 
 function scheduleEngMidnight(){
@@ -676,7 +718,9 @@ async function boot(){
     document.querySelectorAll(".vtab").forEach(b=>{
       b.addEventListener("click", ()=> setView(b.dataset.view));
     });
-    if (location.hash === "#library") setView("library", false);
+    const initial = viewFromHash();
+    if (initial !== "daily") setView(initial, false);
+    window.addEventListener("hashchange", ()=> setView(viewFromHash(), false));
   } catch(e){
     document.querySelector(".wrap").insertAdjacentHTML("beforeend",
       `<div class="err">데이터를 불러오지 못했습니다. (${esc(e.message)}) — data.json 경로를 확인해 주세요.</div>`);
