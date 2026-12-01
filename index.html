@@ -152,6 +152,15 @@
   .badge[data-s="진행중"]{background:var(--prog-bg);color:var(--prog)}
   .res{font-size:12.5px;color:var(--ink-soft);margin-top:4px}
   .cat{display:inline-block;margin-top:7px;font-size:10.5px;font-weight:700;color:#5b6b85;background:#f1f4f9;border-radius:6px;padding:2px 7px}
+  .tlink{
+    display:inline-flex;align-items:center;gap:4px;margin-top:8px;text-decoration:none;
+    font-size:11.5px;font-weight:800;color:var(--brand);background:var(--brand-soft);
+    border:1px solid #cfdcfa;border-radius:999px;padding:4px 10px;letter-spacing:-.1px;white-space:nowrap
+  }
+  .tlink:hover{background:#dde7fb}
+  .tlink::after{content:"\2192";margin-left:1px}
+  .cat + .tlink{margin-left:6px}
+  @media (min-width:520px){ .tlink{font-size:12px} }
 
   /* automation */
   .auto{background:var(--card);border-radius:14px;box-shadow:var(--shadow);padding:13px;display:flex;gap:12px}
@@ -592,6 +601,7 @@ function renderDay(){
           </div>
           <div class="res">${esc(t.result || "")}</div>
           ${t.category ? `<span class="cat">#${esc(t.category)}</span>` : ""}
+          ${t.link && t.link.url ? `<a class="tlink" href="${esc(t.link.url)}" target="_blank" rel="noopener noreferrer">${esc(t.link.label || "자료 보기")}</a>` : ""}
         </div>`;
       box.appendChild(el);
     });
