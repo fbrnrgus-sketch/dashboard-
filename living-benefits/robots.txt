@@ -1,4 +1,0 @@
-User-agent: *
-Allow: /
-
-Sitemap: https://fbrnrgus-sketch.github.io/allinformation/sitemap.xml
